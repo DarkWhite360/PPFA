@@ -1,0 +1,12 @@
+C:\Git\PPFA\Senac.ADS.PPFA.SenacEduca\Senac.ADS.PPFA.SenacEduca.ViewModel\bin\Debug\net10.0\Senac.ADS.PPFA.SenacEduca.ViewModel.deps.json
+C:\Git\PPFA\Senac.ADS.PPFA.SenacEduca\Senac.ADS.PPFA.SenacEduca.ViewModel\bin\Debug\net10.0\Senac.ADS.PPFA.SenacEduca.ViewModel.dll
+C:\Git\PPFA\Senac.ADS.PPFA.SenacEduca\Senac.ADS.PPFA.SenacEduca.ViewModel\bin\Debug\net10.0\Senac.ADS.PPFA.SenacEduca.ViewModel.pdb
+C:\Git\PPFA\Senac.ADS.PPFA.SenacEduca\Senac.ADS.PPFA.SenacEduca.ViewModel\obj\Debug\net10.0\Senac.ADS.PPFA.SenacEduca.ViewModel.GeneratedMSBuildEditorConfig.editorconfig
+C:\Git\PPFA\Senac.ADS.PPFA.SenacEduca\Senac.ADS.PPFA.SenacEduca.ViewModel\obj\Debug\net10.0\Senac.ADS.PPFA.SenacEduca.ViewModel.AssemblyInfoInputs.cache
+C:\Git\PPFA\Senac.ADS.PPFA.SenacEduca\Senac.ADS.PPFA.SenacEduca.ViewModel\obj\Debug\net10.0\Senac.ADS.PPFA.SenacEduca.ViewModel.AssemblyInfo.cs
+C:\Git\PPFA\Senac.ADS.PPFA.SenacEduca\Senac.ADS.PPFA.SenacEduca.ViewModel\obj\Debug\net10.0\Senac.ADS.PPFA.SenacEduca.ViewModel.csproj.CoreCompileInputs.cache
+C:\Git\PPFA\Senac.ADS.PPFA.SenacEduca\Senac.ADS.PPFA.SenacEduca.ViewModel\obj\Debug\net10.0\Senac.ADS.PPFA.SenacEduca.ViewModel.sourcelink.json
+C:\Git\PPFA\Senac.ADS.PPFA.SenacEduca\Senac.ADS.PPFA.SenacEduca.ViewModel\obj\Debug\net10.0\Senac.ADS.PPFA.SenacEduca.ViewModel.dll
+C:\Git\PPFA\Senac.ADS.PPFA.SenacEduca\Senac.ADS.PPFA.SenacEduca.ViewModel\obj\Debug\net10.0\refint\Senac.ADS.PPFA.SenacEduca.ViewModel.dll
+C:\Git\PPFA\Senac.ADS.PPFA.SenacEduca\Senac.ADS.PPFA.SenacEduca.ViewModel\obj\Debug\net10.0\Senac.ADS.PPFA.SenacEduca.ViewModel.pdb
+C:\Git\PPFA\Senac.ADS.PPFA.SenacEduca\Senac.ADS.PPFA.SenacEduca.ViewModel\obj\Debug\net10.0\ref\Senac.ADS.PPFA.SenacEduca.ViewModel.dll

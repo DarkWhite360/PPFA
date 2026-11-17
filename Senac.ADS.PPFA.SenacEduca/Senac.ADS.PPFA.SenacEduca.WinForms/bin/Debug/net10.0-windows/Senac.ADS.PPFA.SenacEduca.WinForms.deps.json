@@ -17,7 +17,8 @@
           "Pomelo.EntityFrameworkCore.MySql": "8.0.3",
           "ReaLTaiizor": "3.8.2.1",
           "Senac.ADS.PPFA.SenacEduca.Model": "1.0.0",
-          "Senac.ADS.PPFA.SenacEduca.Repositories": "1.0.0"
+          "Senac.ADS.PPFA.SenacEduca.Repositories": "1.0.0",
+          "Senac.ADS.PPFA.SenacEduca.ViewModel": "1.0.0"
         },
         "runtime": {
           "Senac.ADS.PPFA.SenacEduca.WinForms.dll": {}
@@ -554,6 +555,14 @@
             "fileVersion": "1.0.0.0"
           }
         }
+      },
+      "Senac.ADS.PPFA.SenacEduca.ViewModel/1.0.0": {
+        "runtime": {
+          "Senac.ADS.PPFA.SenacEduca.ViewModel.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
       }
     }
   },
@@ -800,6 +809,11 @@
       "sha512": ""
     },
     "Senac.ADS.PPFA.SenacEduca.Repositories/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Senac.ADS.PPFA.SenacEduca.ViewModel/1.0.0": {
       "type": "project",
       "serviceable": false,
       "sha512": ""

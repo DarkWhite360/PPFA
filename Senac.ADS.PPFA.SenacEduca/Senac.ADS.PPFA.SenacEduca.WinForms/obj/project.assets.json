@@ -778,6 +778,16 @@
         "runtime": {
           "bin/placeholder/Senac.ADS.PPFA.SenacEduca.Repositories.dll": {}
         }
+      },
+      "Senac.ADS.PPFA.SenacEduca.ViewModel/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v10.0",
+        "compile": {
+          "bin/placeholder/Senac.ADS.PPFA.SenacEduca.ViewModel.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/Senac.ADS.PPFA.SenacEduca.ViewModel.dll": {}
+        }
       }
     }
   },
@@ -1998,6 +2008,11 @@
       "type": "project",
       "path": "../Senac.ADS.PPFA.SenacEduca.Repositories/Senac.ADS.PPFA.SenacEduca.Repositories.csproj",
       "msbuildProject": "../Senac.ADS.PPFA.SenacEduca.Repositories/Senac.ADS.PPFA.SenacEduca.Repositories.csproj"
+    },
+    "Senac.ADS.PPFA.SenacEduca.ViewModel/1.0.0": {
+      "type": "project",
+      "path": "../Senac.ADS.PPFA.SenacEduca.ViewModel/Senac.ADS.PPFA.SenacEduca.ViewModel.csproj",
+      "msbuildProject": "../Senac.ADS.PPFA.SenacEduca.ViewModel/Senac.ADS.PPFA.SenacEduca.ViewModel.csproj"
     }
   },
   "projectFileDependencyGroups": {
@@ -2012,7 +2027,8 @@
       "Pomelo.EntityFrameworkCore.MySql >= 8.0.3",
       "ReaLTaiizor >= 3.8.2.1",
       "Senac.ADS.PPFA.SenacEduca.Model >= 1.0.0",
-      "Senac.ADS.PPFA.SenacEduca.Repositories >= 1.0.0"
+      "Senac.ADS.PPFA.SenacEduca.Repositories >= 1.0.0",
+      "Senac.ADS.PPFA.SenacEduca.ViewModel >= 1.0.0"
     ]
   },
   "packageFolders": {
@@ -2054,6 +2070,9 @@
             },
             "C:\\Git\\PPFA\\Senac.ADS.PPFA.SenacEduca\\Senac.ADS.PPFA.SenacEduca.Repositories\\Senac.ADS.PPFA.SenacEduca.Repositories.csproj": {
               "projectPath": "C:\\Git\\PPFA\\Senac.ADS.PPFA.SenacEduca\\Senac.ADS.PPFA.SenacEduca.Repositories\\Senac.ADS.PPFA.SenacEduca.Repositories.csproj"
+            },
+            "C:\\Git\\PPFA\\Senac.ADS.PPFA.SenacEduca\\Senac.ADS.PPFA.SenacEduca.ViewModel\\Senac.ADS.PPFA.SenacEduca.ViewModel.csproj": {
+              "projectPath": "C:\\Git\\PPFA\\Senac.ADS.PPFA.SenacEduca\\Senac.ADS.PPFA.SenacEduca.ViewModel\\Senac.ADS.PPFA.SenacEduca.ViewModel.csproj"
             }
           }
         }
