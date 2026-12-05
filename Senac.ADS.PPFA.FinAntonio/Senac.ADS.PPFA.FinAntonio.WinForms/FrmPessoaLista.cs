@@ -1,6 +1,8 @@
+using ReaLTaiizor.Forms;
+
 namespace Senac.ADS.PPFA.FinAntonio.WinForms
 {
-    public partial class FrmPessoaLista : Form
+    public partial class FrmPessoaLista : MaterialForm
     {
         public FrmPessoaLista()
         {

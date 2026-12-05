@@ -1,4 +1,5 @@
-﻿using System;
+﻿using ReaLTaiizor.Forms;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -8,7 +9,7 @@ using System.Windows.Forms;
 
 namespace Senac.ADS.PPFA.FinAntonio.WinForms
 {
-    public partial class FrmPessoa : Form
+    public partial class FrmPessoa : MaterialForm
     {
         public FrmPessoa()
         {
