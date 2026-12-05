@@ -32,8 +32,4 @@
 		<ProjectReference Include="..\Senac.ADS.PPFA.FinAntonio.Models1\Senac.ADS.PPFA.FinAntonio.Models1.csproj" />
 	</ItemGroup>
 
-	<ItemGroup>
-	  <Folder Include="Repositories\" />
-	</ItemGroup>
-
 </Project>

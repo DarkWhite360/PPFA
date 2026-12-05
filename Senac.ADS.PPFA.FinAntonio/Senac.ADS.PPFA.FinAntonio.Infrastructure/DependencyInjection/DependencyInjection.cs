@@ -1,6 +1,8 @@
 ﻿using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.DependencyInjection;
 using Senac.ADS.PPFA.FinAntonio.Infrastructure.Data;
+using Senac.ADS.PPFA.FinAntonio.Infrastructure.Repositories;
+using Senac.ADS.PPFA.FinAntonio.Infrastructure.Repositories.Interfaces;
 
 namespace Senac.ADS.PPFA.FinAntonio.Infrastructure.DependencyInjection
 {
@@ -15,6 +17,13 @@ namespace Senac.ADS.PPFA.FinAntonio.Infrastructure.DependencyInjection
             {
                 options.UseMySQL(connectionString);
             });
+
+            services.AddScoped<IPessoaRepository, PessoaRepository>();
+            services.AddScoped<IContaRepository, ContaRepository>();
+            services.AddScoped<IFormaPagamentoRepository, FormaPagamentoRepository>();
+            services.AddScoped<IMovimentacaoRepository, MovimentacaoRepository>();
+            services.AddScoped<IPagamentoMovimentacaoRepository, PagamentoMovimentacaoRepository>();
+
 
             return services;
         }

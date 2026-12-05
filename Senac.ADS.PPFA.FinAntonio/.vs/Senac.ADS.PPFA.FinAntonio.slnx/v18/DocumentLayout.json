@@ -1,12 +1,207 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4\u00BA Semestre\\PPFA\\Senac.ADS.PPFA.FinAntonio\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8038BEC7-041D-4FF1-953E-00612F0D89AB}|Senac.ADS.PPFA.FinAntonio.Infrastructure\\Senac.ADS.PPFA.FinAntonio.Infrastructure.csproj|c:\\users\\anton\\onedrive\\documentos\\ads\\4\u00BA semestre\\ppfa\\senac.ads.ppfa.finantonio\\senac.ads.ppfa.finantonio.infrastructure\\dependencyinjection\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8038BEC7-041D-4FF1-953E-00612F0D89AB}|Senac.ADS.PPFA.FinAntonio.Infrastructure\\Senac.ADS.PPFA.FinAntonio.Infrastructure.csproj|solutionrelative:senac.ads.ppfa.finantonio.infrastructure\\dependencyinjection\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8038BEC7-041D-4FF1-953E-00612F0D89AB}|Senac.ADS.PPFA.FinAntonio.Infrastructure\\Senac.ADS.PPFA.FinAntonio.Infrastructure.csproj|c:\\users\\anton\\onedrive\\documentos\\ads\\4\u00BA semestre\\ppfa\\senac.ads.ppfa.finantonio\\senac.ads.ppfa.finantonio.infrastructure\\repositories\\pagamentomovimentacaorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8038BEC7-041D-4FF1-953E-00612F0D89AB}|Senac.ADS.PPFA.FinAntonio.Infrastructure\\Senac.ADS.PPFA.FinAntonio.Infrastructure.csproj|solutionrelative:senac.ads.ppfa.finantonio.infrastructure\\repositories\\pagamentomovimentacaorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8038BEC7-041D-4FF1-953E-00612F0D89AB}|Senac.ADS.PPFA.FinAntonio.Infrastructure\\Senac.ADS.PPFA.FinAntonio.Infrastructure.csproj|c:\\users\\anton\\onedrive\\documentos\\ads\\4\u00BA semestre\\ppfa\\senac.ads.ppfa.finantonio\\senac.ads.ppfa.finantonio.infrastructure\\repositories\\interfaces\\ipagamentomovimentacaorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8038BEC7-041D-4FF1-953E-00612F0D89AB}|Senac.ADS.PPFA.FinAntonio.Infrastructure\\Senac.ADS.PPFA.FinAntonio.Infrastructure.csproj|solutionrelative:senac.ads.ppfa.finantonio.infrastructure\\repositories\\interfaces\\ipagamentomovimentacaorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8038BEC7-041D-4FF1-953E-00612F0D89AB}|Senac.ADS.PPFA.FinAntonio.Infrastructure\\Senac.ADS.PPFA.FinAntonio.Infrastructure.csproj|c:\\users\\anton\\onedrive\\documentos\\ads\\4\u00BA semestre\\ppfa\\senac.ads.ppfa.finantonio\\senac.ads.ppfa.finantonio.infrastructure\\repositories\\movimentacaorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8038BEC7-041D-4FF1-953E-00612F0D89AB}|Senac.ADS.PPFA.FinAntonio.Infrastructure\\Senac.ADS.PPFA.FinAntonio.Infrastructure.csproj|solutionrelative:senac.ads.ppfa.finantonio.infrastructure\\repositories\\movimentacaorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8038BEC7-041D-4FF1-953E-00612F0D89AB}|Senac.ADS.PPFA.FinAntonio.Infrastructure\\Senac.ADS.PPFA.FinAntonio.Infrastructure.csproj|c:\\users\\anton\\onedrive\\documentos\\ads\\4\u00BA semestre\\ppfa\\senac.ads.ppfa.finantonio\\senac.ads.ppfa.finantonio.infrastructure\\repositories\\pessoarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8038BEC7-041D-4FF1-953E-00612F0D89AB}|Senac.ADS.PPFA.FinAntonio.Infrastructure\\Senac.ADS.PPFA.FinAntonio.Infrastructure.csproj|solutionrelative:senac.ads.ppfa.finantonio.infrastructure\\repositories\\pessoarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8038BEC7-041D-4FF1-953E-00612F0D89AB}|Senac.ADS.PPFA.FinAntonio.Infrastructure\\Senac.ADS.PPFA.FinAntonio.Infrastructure.csproj|c:\\users\\anton\\onedrive\\documentos\\ads\\4\u00BA semestre\\ppfa\\senac.ads.ppfa.finantonio\\senac.ads.ppfa.finantonio.infrastructure\\repositories\\formapagamentorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8038BEC7-041D-4FF1-953E-00612F0D89AB}|Senac.ADS.PPFA.FinAntonio.Infrastructure\\Senac.ADS.PPFA.FinAntonio.Infrastructure.csproj|solutionrelative:senac.ads.ppfa.finantonio.infrastructure\\repositories\\formapagamentorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8038BEC7-041D-4FF1-953E-00612F0D89AB}|Senac.ADS.PPFA.FinAntonio.Infrastructure\\Senac.ADS.PPFA.FinAntonio.Infrastructure.csproj|c:\\users\\anton\\onedrive\\documentos\\ads\\4\u00BA semestre\\ppfa\\senac.ads.ppfa.finantonio\\senac.ads.ppfa.finantonio.infrastructure\\repositories\\contarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8038BEC7-041D-4FF1-953E-00612F0D89AB}|Senac.ADS.PPFA.FinAntonio.Infrastructure\\Senac.ADS.PPFA.FinAntonio.Infrastructure.csproj|solutionrelative:senac.ads.ppfa.finantonio.infrastructure\\repositories\\contarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8038BEC7-041D-4FF1-953E-00612F0D89AB}|Senac.ADS.PPFA.FinAntonio.Infrastructure\\Senac.ADS.PPFA.FinAntonio.Infrastructure.csproj|c:\\users\\anton\\onedrive\\documentos\\ads\\4\u00BA semestre\\ppfa\\senac.ads.ppfa.finantonio\\senac.ads.ppfa.finantonio.infrastructure\\repositories\\interfaces\\imovimentacaorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8038BEC7-041D-4FF1-953E-00612F0D89AB}|Senac.ADS.PPFA.FinAntonio.Infrastructure\\Senac.ADS.PPFA.FinAntonio.Infrastructure.csproj|solutionrelative:senac.ads.ppfa.finantonio.infrastructure\\repositories\\interfaces\\imovimentacaorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8038BEC7-041D-4FF1-953E-00612F0D89AB}|Senac.ADS.PPFA.FinAntonio.Infrastructure\\Senac.ADS.PPFA.FinAntonio.Infrastructure.csproj|c:\\users\\anton\\onedrive\\documentos\\ads\\4\u00BA semestre\\ppfa\\senac.ads.ppfa.finantonio\\senac.ads.ppfa.finantonio.infrastructure\\repositories\\interfaces\\iformapagamentorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8038BEC7-041D-4FF1-953E-00612F0D89AB}|Senac.ADS.PPFA.FinAntonio.Infrastructure\\Senac.ADS.PPFA.FinAntonio.Infrastructure.csproj|solutionrelative:senac.ads.ppfa.finantonio.infrastructure\\repositories\\interfaces\\iformapagamentorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8038BEC7-041D-4FF1-953E-00612F0D89AB}|Senac.ADS.PPFA.FinAntonio.Infrastructure\\Senac.ADS.PPFA.FinAntonio.Infrastructure.csproj|c:\\users\\anton\\onedrive\\documentos\\ads\\4\u00BA semestre\\ppfa\\senac.ads.ppfa.finantonio\\senac.ads.ppfa.finantonio.infrastructure\\repositories\\interfaces\\icontarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8038BEC7-041D-4FF1-953E-00612F0D89AB}|Senac.ADS.PPFA.FinAntonio.Infrastructure\\Senac.ADS.PPFA.FinAntonio.Infrastructure.csproj|solutionrelative:senac.ads.ppfa.finantonio.infrastructure\\repositories\\interfaces\\icontarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8038BEC7-041D-4FF1-953E-00612F0D89AB}|Senac.ADS.PPFA.FinAntonio.Infrastructure\\Senac.ADS.PPFA.FinAntonio.Infrastructure.csproj|c:\\users\\anton\\onedrive\\documentos\\ads\\4\u00BA semestre\\ppfa\\senac.ads.ppfa.finantonio\\senac.ads.ppfa.finantonio.infrastructure\\data\\finantoniodbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8038BEC7-041D-4FF1-953E-00612F0D89AB}|Senac.ADS.PPFA.FinAntonio.Infrastructure\\Senac.ADS.PPFA.FinAntonio.Infrastructure.csproj|solutionrelative:senac.ads.ppfa.finantonio.infrastructure\\data\\finantoniodbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
       "VerticalTabListWidth": 256,
-      "DocumentGroups": []
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DependencyInjection.cs",
+              "DocumentMoniker": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4\u00BA Semestre\\PPFA\\Senac.ADS.PPFA.FinAntonio\\Senac.ADS.PPFA.FinAntonio.Infrastructure\\DependencyInjection\\DependencyInjection.cs",
+              "RelativeDocumentMoniker": "Senac.ADS.PPFA.FinAntonio.Infrastructure\\DependencyInjection\\DependencyInjection.cs",
+              "ToolTip": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4\u00BA Semestre\\PPFA\\Senac.ADS.PPFA.FinAntonio\\Senac.ADS.PPFA.FinAntonio.Infrastructure\\DependencyInjection\\DependencyInjection.cs",
+              "RelativeToolTip": "Senac.ADS.PPFA.FinAntonio.Infrastructure\\DependencyInjection\\DependencyInjection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T21:01:24.809Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MovimentacaoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4\u00BA Semestre\\PPFA\\Senac.ADS.PPFA.FinAntonio\\Senac.ADS.PPFA.FinAntonio.Infrastructure\\Repositories\\MovimentacaoRepository.cs",
+              "RelativeDocumentMoniker": "Senac.ADS.PPFA.FinAntonio.Infrastructure\\Repositories\\MovimentacaoRepository.cs",
+              "ToolTip": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4\u00BA Semestre\\PPFA\\Senac.ADS.PPFA.FinAntonio\\Senac.ADS.PPFA.FinAntonio.Infrastructure\\Repositories\\MovimentacaoRepository.cs",
+              "RelativeToolTip": "Senac.ADS.PPFA.FinAntonio.Infrastructure\\Repositories\\MovimentacaoRepository.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAkwG4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T20:56:18.954Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PessoaRepository.cs",
+              "DocumentMoniker": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4\u00BA Semestre\\PPFA\\Senac.ADS.PPFA.FinAntonio\\Senac.ADS.PPFA.FinAntonio.Infrastructure\\Repositories\\PessoaRepository.cs",
+              "RelativeDocumentMoniker": "Senac.ADS.PPFA.FinAntonio.Infrastructure\\Repositories\\PessoaRepository.cs",
+              "ToolTip": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4\u00BA Semestre\\PPFA\\Senac.ADS.PPFA.FinAntonio\\Senac.ADS.PPFA.FinAntonio.Infrastructure\\Repositories\\PessoaRepository.cs",
+              "RelativeToolTip": "Senac.ADS.PPFA.FinAntonio.Infrastructure\\Repositories\\PessoaRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T20:57:24.919Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PagamentoMovimentacaoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4\u00BA Semestre\\PPFA\\Senac.ADS.PPFA.FinAntonio\\Senac.ADS.PPFA.FinAntonio.Infrastructure\\Repositories\\PagamentoMovimentacaoRepository.cs",
+              "RelativeDocumentMoniker": "Senac.ADS.PPFA.FinAntonio.Infrastructure\\Repositories\\PagamentoMovimentacaoRepository.cs",
+              "ToolTip": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4\u00BA Semestre\\PPFA\\Senac.ADS.PPFA.FinAntonio\\Senac.ADS.PPFA.FinAntonio.Infrastructure\\Repositories\\PagamentoMovimentacaoRepository.cs",
+              "RelativeToolTip": "Senac.ADS.PPFA.FinAntonio.Infrastructure\\Repositories\\PagamentoMovimentacaoRepository.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAkwGoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T20:57:23.505Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IPagamentoMovimentacaoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4\u00BA Semestre\\PPFA\\Senac.ADS.PPFA.FinAntonio\\Senac.ADS.PPFA.FinAntonio.Infrastructure\\Repositories\\Interfaces\\IPagamentoMovimentacaoRepository.cs",
+              "RelativeDocumentMoniker": "Senac.ADS.PPFA.FinAntonio.Infrastructure\\Repositories\\Interfaces\\IPagamentoMovimentacaoRepository.cs",
+              "ToolTip": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4\u00BA Semestre\\PPFA\\Senac.ADS.PPFA.FinAntonio\\Senac.ADS.PPFA.FinAntonio.Infrastructure\\Repositories\\Interfaces\\IPagamentoMovimentacaoRepository.cs",
+              "RelativeToolTip": "Senac.ADS.PPFA.FinAntonio.Infrastructure\\Repositories\\Interfaces\\IPagamentoMovimentacaoRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T20:56:03.644Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FormaPagamentoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4\u00BA Semestre\\PPFA\\Senac.ADS.PPFA.FinAntonio\\Senac.ADS.PPFA.FinAntonio.Infrastructure\\Repositories\\FormaPagamentoRepository.cs",
+              "RelativeDocumentMoniker": "Senac.ADS.PPFA.FinAntonio.Infrastructure\\Repositories\\FormaPagamentoRepository.cs",
+              "ToolTip": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4\u00BA Semestre\\PPFA\\Senac.ADS.PPFA.FinAntonio\\Senac.ADS.PPFA.FinAntonio.Infrastructure\\Repositories\\FormaPagamentoRepository.cs",
+              "RelativeToolTip": "Senac.ADS.PPFA.FinAntonio.Infrastructure\\Repositories\\FormaPagamentoRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T20:55:30.701Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ContaRepository.cs",
+              "DocumentMoniker": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4\u00BA Semestre\\PPFA\\Senac.ADS.PPFA.FinAntonio\\Senac.ADS.PPFA.FinAntonio.Infrastructure\\Repositories\\ContaRepository.cs",
+              "RelativeDocumentMoniker": "Senac.ADS.PPFA.FinAntonio.Infrastructure\\Repositories\\ContaRepository.cs",
+              "ToolTip": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4\u00BA Semestre\\PPFA\\Senac.ADS.PPFA.FinAntonio\\Senac.ADS.PPFA.FinAntonio.Infrastructure\\Repositories\\ContaRepository.cs",
+              "RelativeToolTip": "Senac.ADS.PPFA.FinAntonio.Infrastructure\\Repositories\\ContaRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T20:53:55.856Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IMovimentacaoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4\u00BA Semestre\\PPFA\\Senac.ADS.PPFA.FinAntonio\\Senac.ADS.PPFA.FinAntonio.Infrastructure\\Repositories\\Interfaces\\IMovimentacaoRepository.cs",
+              "RelativeDocumentMoniker": "Senac.ADS.PPFA.FinAntonio.Infrastructure\\Repositories\\Interfaces\\IMovimentacaoRepository.cs",
+              "ToolTip": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4\u00BA Semestre\\PPFA\\Senac.ADS.PPFA.FinAntonio\\Senac.ADS.PPFA.FinAntonio.Infrastructure\\Repositories\\Interfaces\\IMovimentacaoRepository.cs",
+              "RelativeToolTip": "Senac.ADS.PPFA.FinAntonio.Infrastructure\\Repositories\\Interfaces\\IMovimentacaoRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T20:57:19.385Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IFormaPagamentoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4\u00BA Semestre\\PPFA\\Senac.ADS.PPFA.FinAntonio\\Senac.ADS.PPFA.FinAntonio.Infrastructure\\Repositories\\Interfaces\\IFormaPagamentoRepository.cs",
+              "RelativeDocumentMoniker": "Senac.ADS.PPFA.FinAntonio.Infrastructure\\Repositories\\Interfaces\\IFormaPagamentoRepository.cs",
+              "ToolTip": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4\u00BA Semestre\\PPFA\\Senac.ADS.PPFA.FinAntonio\\Senac.ADS.PPFA.FinAntonio.Infrastructure\\Repositories\\Interfaces\\IFormaPagamentoRepository.cs",
+              "RelativeToolTip": "Senac.ADS.PPFA.FinAntonio.Infrastructure\\Repositories\\Interfaces\\IFormaPagamentoRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T20:55:01.902Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IContaRepository.cs",
+              "DocumentMoniker": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4\u00BA Semestre\\PPFA\\Senac.ADS.PPFA.FinAntonio\\Senac.ADS.PPFA.FinAntonio.Infrastructure\\Repositories\\Interfaces\\IContaRepository.cs",
+              "RelativeDocumentMoniker": "Senac.ADS.PPFA.FinAntonio.Infrastructure\\Repositories\\Interfaces\\IContaRepository.cs",
+              "ToolTip": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4\u00BA Semestre\\PPFA\\Senac.ADS.PPFA.FinAntonio\\Senac.ADS.PPFA.FinAntonio.Infrastructure\\Repositories\\Interfaces\\IContaRepository.cs",
+              "RelativeToolTip": "Senac.ADS.PPFA.FinAntonio.Infrastructure\\Repositories\\Interfaces\\IContaRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T20:53:03.583Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "FinAntonioDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4\u00BA Semestre\\PPFA\\Senac.ADS.PPFA.FinAntonio\\Senac.ADS.PPFA.FinAntonio.Infrastructure\\Data\\FinAntonioDbContext.cs",
+              "RelativeDocumentMoniker": "Senac.ADS.PPFA.FinAntonio.Infrastructure\\Data\\FinAntonioDbContext.cs",
+              "ToolTip": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4\u00BA Semestre\\PPFA\\Senac.ADS.PPFA.FinAntonio\\Senac.ADS.PPFA.FinAntonio.Infrastructure\\Data\\FinAntonioDbContext.cs",
+              "RelativeToolTip": "Senac.ADS.PPFA.FinAntonio.Infrastructure\\Data\\FinAntonioDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T20:51:50.128Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
     }
   ]
 }
