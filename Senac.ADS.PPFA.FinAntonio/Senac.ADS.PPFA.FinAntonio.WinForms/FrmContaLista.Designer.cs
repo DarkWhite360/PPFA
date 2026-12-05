@@ -32,7 +32,6 @@
             DataGridViewCellStyle dataGridViewCellStyle5 = new DataGridViewCellStyle();
             DataGridViewCellStyle dataGridViewCellStyle6 = new DataGridViewCellStyle();
             materialCard1 = new ReaLTaiizor.Controls.MaterialCard();
-            mySqlCommand1 = new MySqlConnector.MySqlCommand();
             txtCodigo = new ReaLTaiizor.Controls.MaterialTextBoxEdit();
             txtAgencia = new ReaLTaiizor.Controls.MaterialMaskedTextBox();
             txtConta = new ReaLTaiizor.Controls.MaterialMaskedTextBox();
@@ -71,13 +70,7 @@
             materialCard1.Size = new Size(774, 149);
             materialCard1.TabIndex = 0;
             materialCard1.Tag = "";
-            // 
-            // mySqlCommand1
-            // 
-            mySqlCommand1.CommandTimeout = 0;
-            mySqlCommand1.Connection = null;
-            mySqlCommand1.Transaction = null;
-            mySqlCommand1.UpdatedRowSource = System.Data.UpdateRowSource.None;
+            
             // 
             // txtCodigo
             // 
@@ -407,7 +400,6 @@
 
         private ReaLTaiizor.Controls.MaterialCard materialCard1;
         private ReaLTaiizor.Controls.MaterialTextBoxEdit txtCodigo;
-        private MySqlConnector.MySqlCommand mySqlCommand1;
         private ReaLTaiizor.Controls.MaterialMaskedTextBox txtAgencia;
         private ReaLTaiizor.Controls.MaterialMaskedTextBox txtConta;
         private ReaLTaiizor.Controls.MaterialMaskedTextBox txtDigito;

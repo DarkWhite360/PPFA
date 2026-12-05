@@ -8,25 +8,15 @@
     <ImplicitUsings>enable</ImplicitUsings>
   </PropertyGroup>
 
-  <ItemGroup>
-    <PackageReference Include="Equin.ApplicationFramework.BindingListView" Version="1.4.5222.35545" />
-    <PackageReference Include="Microsoft.EntityFrameworkCore" Version="8.0.15" />
-    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="8.0.15">
-      <PrivateAssets>all</PrivateAssets>
-      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
-    </PackageReference>
-    <PackageReference Include="Microsoft.EntityFrameworkCore.Proxies" Version="8.0.15" />
-    <PackageReference Include="Microsoft.EntityFrameworkCore.Tools" Version="8.0.15">
-      <PrivateAssets>all</PrivateAssets>
-      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
-    </PackageReference>
-    <PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="10.0.14" />
-    <PackageReference Include="Microsoft.Extensions.Options" Version="10.0.14" />
-    <PackageReference Include="Pomelo.EntityFrameworkCore.MySql" Version="8.0.3" />
-    <PackageReference Include="ReaLTaiizor" Version="3.8.2.1" />
-  </ItemGroup>
+	<ItemGroup>
+		<PackageReference Include="Equin.ApplicationFramework.BindingListView" Version="1.4.5222.35545" />
+		<PackageReference Include="ReaLTaiizor" Version="3.8.2.1" />
+		<PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="10.0.15" />
+		<PackageReference Include="Microsoft.Extensions.Options" Version="10.0.15" />
+	</ItemGroup>
 
   <ItemGroup>
+    <ProjectReference Include="..\Senac.ADS.PPFA.FinAntonio.Infrastructure\Senac.ADS.PPFA.FinAntonio.Infrastructure.csproj" />
     <ProjectReference Include="..\Senac.ADS.PPFA.FinAntonio.Models1\Senac.ADS.PPFA.FinAntonio.Models1.csproj" />
   </ItemGroup>
 
