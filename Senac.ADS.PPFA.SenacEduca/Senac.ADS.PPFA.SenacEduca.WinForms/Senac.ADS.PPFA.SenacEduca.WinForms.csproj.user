@@ -7,5 +7,11 @@
     <Compile Update="FrmAlunoLocalizar.cs">
       <SubType>Form</SubType>
     </Compile>
+    <Compile Update="FrmTurma.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmTurmaLocalizar.cs">
+      <SubType>Form</SubType>
+    </Compile>
   </ItemGroup>
 </Project>

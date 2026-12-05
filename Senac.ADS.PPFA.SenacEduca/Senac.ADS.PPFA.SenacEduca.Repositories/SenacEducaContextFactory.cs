@@ -8,7 +8,7 @@ namespace Senac.ADS.PPFA.SenacEduca.Repositories
         public SenacEducaContext CreateDbContext(string[]? args = null)
         {
             var builder = new DbContextOptionsBuilder<SenacEducaContext>();
-            var connectionString = "server=localhost;user=root;password=Senac123;database=senaceducadb;";
+            var connectionString = "server=localhost;user=root;password=@AntonioWhite360;database=senaceducadb;";
 
             builder.UseMySql(connectionString, ServerVersion.AutoDetect(connectionString));
             return new SenacEducaContext(builder.Options);

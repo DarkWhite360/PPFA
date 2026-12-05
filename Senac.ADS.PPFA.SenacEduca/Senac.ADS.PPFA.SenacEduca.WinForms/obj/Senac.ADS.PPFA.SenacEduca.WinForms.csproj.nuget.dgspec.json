@@ -1,23 +1,23 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Git\\PPFA\\Senac.ADS.PPFA.SenacEduca\\Senac.ADS.PPFA.SenacEduca.WinForms\\Senac.ADS.PPFA.SenacEduca.WinForms.csproj": {}
+    "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4º Semestre\\PPFA\\Senac.ADS.PPFA.SenacEduca\\Senac.ADS.PPFA.SenacEduca.WinForms\\Senac.ADS.PPFA.SenacEduca.WinForms.csproj": {}
   },
   "projects": {
-    "C:\\Git\\PPFA\\Senac.ADS.PPFA.SenacEduca\\Senac.ADS.PPFA.SenacEduca.Model\\Senac.ADS.PPFA.SenacEduca.Model.csproj": {
+    "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4º Semestre\\PPFA\\Senac.ADS.PPFA.SenacEduca\\Senac.ADS.PPFA.SenacEduca.Model\\Senac.ADS.PPFA.SenacEduca.Model.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Git\\PPFA\\Senac.ADS.PPFA.SenacEduca\\Senac.ADS.PPFA.SenacEduca.Model\\Senac.ADS.PPFA.SenacEduca.Model.csproj",
+        "projectUniqueName": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4º Semestre\\PPFA\\Senac.ADS.PPFA.SenacEduca\\Senac.ADS.PPFA.SenacEduca.Model\\Senac.ADS.PPFA.SenacEduca.Model.csproj",
         "projectName": "Senac.ADS.PPFA.SenacEduca.Model",
-        "projectPath": "C:\\Git\\PPFA\\Senac.ADS.PPFA.SenacEduca\\Senac.ADS.PPFA.SenacEduca.Model\\Senac.ADS.PPFA.SenacEduca.Model.csproj",
-        "packagesPath": "C:\\Users\\antonio.3970\\.nuget\\packages\\",
-        "outputPath": "C:\\Git\\PPFA\\Senac.ADS.PPFA.SenacEduca\\Senac.ADS.PPFA.SenacEduca.Model\\obj\\",
+        "projectPath": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4º Semestre\\PPFA\\Senac.ADS.PPFA.SenacEduca\\Senac.ADS.PPFA.SenacEduca.Model\\Senac.ADS.PPFA.SenacEduca.Model.csproj",
+        "packagesPath": "C:\\Users\\anton\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4º Semestre\\PPFA\\Senac.ADS.PPFA.SenacEduca\\Senac.ADS.PPFA.SenacEduca.Model\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\antonio.3970\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\anton\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -46,7 +46,7 @@
           "auditLevel": "low",
           "auditMode": "all"
         },
-        "SdkAnalysisLevel": "10.0.300"
+        "SdkAnalysisLevel": "10.0.400"
       },
       "frameworks": {
         "net10.0": {
@@ -68,7 +68,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.302/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.401/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.CSharp": "(,4.7.32767]",
             "Microsoft.VisualBasic": "(,10.4.32767]",
@@ -346,20 +346,20 @@
         }
       }
     },
-    "C:\\Git\\PPFA\\Senac.ADS.PPFA.SenacEduca\\Senac.ADS.PPFA.SenacEduca.Repositories\\Senac.ADS.PPFA.SenacEduca.Repositories.csproj": {
+    "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4º Semestre\\PPFA\\Senac.ADS.PPFA.SenacEduca\\Senac.ADS.PPFA.SenacEduca.Repositories\\Senac.ADS.PPFA.SenacEduca.Repositories.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Git\\PPFA\\Senac.ADS.PPFA.SenacEduca\\Senac.ADS.PPFA.SenacEduca.Repositories\\Senac.ADS.PPFA.SenacEduca.Repositories.csproj",
+        "projectUniqueName": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4º Semestre\\PPFA\\Senac.ADS.PPFA.SenacEduca\\Senac.ADS.PPFA.SenacEduca.Repositories\\Senac.ADS.PPFA.SenacEduca.Repositories.csproj",
         "projectName": "Senac.ADS.PPFA.SenacEduca.Repositories",
-        "projectPath": "C:\\Git\\PPFA\\Senac.ADS.PPFA.SenacEduca\\Senac.ADS.PPFA.SenacEduca.Repositories\\Senac.ADS.PPFA.SenacEduca.Repositories.csproj",
-        "packagesPath": "C:\\Users\\antonio.3970\\.nuget\\packages\\",
-        "outputPath": "C:\\Git\\PPFA\\Senac.ADS.PPFA.SenacEduca\\Senac.ADS.PPFA.SenacEduca.Repositories\\obj\\",
+        "projectPath": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4º Semestre\\PPFA\\Senac.ADS.PPFA.SenacEduca\\Senac.ADS.PPFA.SenacEduca.Repositories\\Senac.ADS.PPFA.SenacEduca.Repositories.csproj",
+        "packagesPath": "C:\\Users\\anton\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4º Semestre\\PPFA\\Senac.ADS.PPFA.SenacEduca\\Senac.ADS.PPFA.SenacEduca.Repositories\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\antonio.3970\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\anton\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -376,8 +376,8 @@
             "framework": "net10.0",
             "targetAlias": "net10.0",
             "projectReferences": {
-              "C:\\Git\\PPFA\\Senac.ADS.PPFA.SenacEduca\\Senac.ADS.PPFA.SenacEduca.Model\\Senac.ADS.PPFA.SenacEduca.Model.csproj": {
-                "projectPath": "C:\\Git\\PPFA\\Senac.ADS.PPFA.SenacEduca\\Senac.ADS.PPFA.SenacEduca.Model\\Senac.ADS.PPFA.SenacEduca.Model.csproj"
+              "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4º Semestre\\PPFA\\Senac.ADS.PPFA.SenacEduca\\Senac.ADS.PPFA.SenacEduca.Model\\Senac.ADS.PPFA.SenacEduca.Model.csproj": {
+                "projectPath": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4º Semestre\\PPFA\\Senac.ADS.PPFA.SenacEduca\\Senac.ADS.PPFA.SenacEduca.Model\\Senac.ADS.PPFA.SenacEduca.Model.csproj"
               }
             }
           }
@@ -392,7 +392,7 @@
           "auditLevel": "low",
           "auditMode": "all"
         },
-        "SdkAnalysisLevel": "10.0.300"
+        "SdkAnalysisLevel": "10.0.400"
       },
       "frameworks": {
         "net10.0": {
@@ -440,7 +440,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.302/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.401/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.CSharp": "(,4.7.32767]",
             "Microsoft.VisualBasic": "(,10.4.32767]",
@@ -718,20 +718,20 @@
         }
       }
     },
-    "C:\\Git\\PPFA\\Senac.ADS.PPFA.SenacEduca\\Senac.ADS.PPFA.SenacEduca.ViewModel\\Senac.ADS.PPFA.SenacEduca.ViewModel.csproj": {
+    "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4º Semestre\\PPFA\\Senac.ADS.PPFA.SenacEduca\\Senac.ADS.PPFA.SenacEduca.ViewModel\\Senac.ADS.PPFA.SenacEduca.ViewModel.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Git\\PPFA\\Senac.ADS.PPFA.SenacEduca\\Senac.ADS.PPFA.SenacEduca.ViewModel\\Senac.ADS.PPFA.SenacEduca.ViewModel.csproj",
+        "projectUniqueName": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4º Semestre\\PPFA\\Senac.ADS.PPFA.SenacEduca\\Senac.ADS.PPFA.SenacEduca.ViewModel\\Senac.ADS.PPFA.SenacEduca.ViewModel.csproj",
         "projectName": "Senac.ADS.PPFA.SenacEduca.ViewModel",
-        "projectPath": "C:\\Git\\PPFA\\Senac.ADS.PPFA.SenacEduca\\Senac.ADS.PPFA.SenacEduca.ViewModel\\Senac.ADS.PPFA.SenacEduca.ViewModel.csproj",
-        "packagesPath": "C:\\Users\\antonio.3970\\.nuget\\packages\\",
-        "outputPath": "C:\\Git\\PPFA\\Senac.ADS.PPFA.SenacEduca\\Senac.ADS.PPFA.SenacEduca.ViewModel\\obj\\",
+        "projectPath": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4º Semestre\\PPFA\\Senac.ADS.PPFA.SenacEduca\\Senac.ADS.PPFA.SenacEduca.ViewModel\\Senac.ADS.PPFA.SenacEduca.ViewModel.csproj",
+        "packagesPath": "C:\\Users\\anton\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4º Semestre\\PPFA\\Senac.ADS.PPFA.SenacEduca\\Senac.ADS.PPFA.SenacEduca.ViewModel\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\antonio.3970\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\anton\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -760,7 +760,7 @@
           "auditLevel": "low",
           "auditMode": "all"
         },
-        "SdkAnalysisLevel": "10.0.300"
+        "SdkAnalysisLevel": "10.0.400"
       },
       "frameworks": {
         "net10.0": {
@@ -782,7 +782,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.302/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.401/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.CSharp": "(,4.7.32767]",
             "Microsoft.VisualBasic": "(,10.4.32767]",
@@ -1060,20 +1060,20 @@
         }
       }
     },
-    "C:\\Git\\PPFA\\Senac.ADS.PPFA.SenacEduca\\Senac.ADS.PPFA.SenacEduca.WinForms\\Senac.ADS.PPFA.SenacEduca.WinForms.csproj": {
+    "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4º Semestre\\PPFA\\Senac.ADS.PPFA.SenacEduca\\Senac.ADS.PPFA.SenacEduca.WinForms\\Senac.ADS.PPFA.SenacEduca.WinForms.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Git\\PPFA\\Senac.ADS.PPFA.SenacEduca\\Senac.ADS.PPFA.SenacEduca.WinForms\\Senac.ADS.PPFA.SenacEduca.WinForms.csproj",
+        "projectUniqueName": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4º Semestre\\PPFA\\Senac.ADS.PPFA.SenacEduca\\Senac.ADS.PPFA.SenacEduca.WinForms\\Senac.ADS.PPFA.SenacEduca.WinForms.csproj",
         "projectName": "Senac.ADS.PPFA.SenacEduca.WinForms",
-        "projectPath": "C:\\Git\\PPFA\\Senac.ADS.PPFA.SenacEduca\\Senac.ADS.PPFA.SenacEduca.WinForms\\Senac.ADS.PPFA.SenacEduca.WinForms.csproj",
-        "packagesPath": "C:\\Users\\antonio.3970\\.nuget\\packages\\",
-        "outputPath": "C:\\Git\\PPFA\\Senac.ADS.PPFA.SenacEduca\\Senac.ADS.PPFA.SenacEduca.WinForms\\obj\\",
+        "projectPath": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4º Semestre\\PPFA\\Senac.ADS.PPFA.SenacEduca\\Senac.ADS.PPFA.SenacEduca.WinForms\\Senac.ADS.PPFA.SenacEduca.WinForms.csproj",
+        "packagesPath": "C:\\Users\\anton\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4º Semestre\\PPFA\\Senac.ADS.PPFA.SenacEduca\\Senac.ADS.PPFA.SenacEduca.WinForms\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\antonio.3970\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\anton\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -1090,14 +1090,14 @@
             "framework": "net10.0-windows7.0",
             "targetAlias": "net10.0-windows",
             "projectReferences": {
-              "C:\\Git\\PPFA\\Senac.ADS.PPFA.SenacEduca\\Senac.ADS.PPFA.SenacEduca.Model\\Senac.ADS.PPFA.SenacEduca.Model.csproj": {
-                "projectPath": "C:\\Git\\PPFA\\Senac.ADS.PPFA.SenacEduca\\Senac.ADS.PPFA.SenacEduca.Model\\Senac.ADS.PPFA.SenacEduca.Model.csproj"
+              "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4º Semestre\\PPFA\\Senac.ADS.PPFA.SenacEduca\\Senac.ADS.PPFA.SenacEduca.Model\\Senac.ADS.PPFA.SenacEduca.Model.csproj": {
+                "projectPath": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4º Semestre\\PPFA\\Senac.ADS.PPFA.SenacEduca\\Senac.ADS.PPFA.SenacEduca.Model\\Senac.ADS.PPFA.SenacEduca.Model.csproj"
               },
-              "C:\\Git\\PPFA\\Senac.ADS.PPFA.SenacEduca\\Senac.ADS.PPFA.SenacEduca.Repositories\\Senac.ADS.PPFA.SenacEduca.Repositories.csproj": {
-                "projectPath": "C:\\Git\\PPFA\\Senac.ADS.PPFA.SenacEduca\\Senac.ADS.PPFA.SenacEduca.Repositories\\Senac.ADS.PPFA.SenacEduca.Repositories.csproj"
+              "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4º Semestre\\PPFA\\Senac.ADS.PPFA.SenacEduca\\Senac.ADS.PPFA.SenacEduca.Repositories\\Senac.ADS.PPFA.SenacEduca.Repositories.csproj": {
+                "projectPath": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4º Semestre\\PPFA\\Senac.ADS.PPFA.SenacEduca\\Senac.ADS.PPFA.SenacEduca.Repositories\\Senac.ADS.PPFA.SenacEduca.Repositories.csproj"
               },
-              "C:\\Git\\PPFA\\Senac.ADS.PPFA.SenacEduca\\Senac.ADS.PPFA.SenacEduca.ViewModel\\Senac.ADS.PPFA.SenacEduca.ViewModel.csproj": {
-                "projectPath": "C:\\Git\\PPFA\\Senac.ADS.PPFA.SenacEduca\\Senac.ADS.PPFA.SenacEduca.ViewModel\\Senac.ADS.PPFA.SenacEduca.ViewModel.csproj"
+              "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4º Semestre\\PPFA\\Senac.ADS.PPFA.SenacEduca\\Senac.ADS.PPFA.SenacEduca.ViewModel\\Senac.ADS.PPFA.SenacEduca.ViewModel.csproj": {
+                "projectPath": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4º Semestre\\PPFA\\Senac.ADS.PPFA.SenacEduca\\Senac.ADS.PPFA.SenacEduca.ViewModel\\Senac.ADS.PPFA.SenacEduca.ViewModel.csproj"
               }
             }
           }
@@ -1112,7 +1112,7 @@
           "auditLevel": "low",
           "auditMode": "all"
         },
-        "SdkAnalysisLevel": "10.0.300"
+        "SdkAnalysisLevel": "10.0.400"
       },
       "frameworks": {
         "net10.0-windows": {
@@ -1123,37 +1123,13 @@
               "target": "Package",
               "version": "[1.4.5222.35545, )"
             },
-            "Microsoft.EntityFrameworkCore": {
-              "target": "Package",
-              "version": "[8.0.15, )"
-            },
-            "Microsoft.EntityFrameworkCore.Design": {
-              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
-              "suppressParent": "All",
-              "target": "Package",
-              "version": "[8.0.15, )"
-            },
-            "Microsoft.EntityFrameworkCore.Proxies": {
-              "target": "Package",
-              "version": "[8.0.15, )"
-            },
-            "Microsoft.EntityFrameworkCore.Tools": {
-              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
-              "suppressParent": "All",
+            "Microsoft.EntityFrameworkCore.Relational": {
               "target": "Package",
               "version": "[8.0.15, )"
             },
             "Microsoft.Extensions.DependencyInjection": {
               "target": "Package",
               "version": "[10.0.14, )"
-            },
-            "Microsoft.Extensions.Options": {
-              "target": "Package",
-              "version": "[10.0.14, )"
-            },
-            "Pomelo.EntityFrameworkCore.MySql": {
-              "target": "Package",
-              "version": "[8.0.3, )"
             },
             "ReaLTaiizor": {
               "target": "Package",
@@ -1179,7 +1155,7 @@
               "privateAssets": "none"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.302/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.401/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.CSharp": "(,4.7.32767]",
             "Microsoft.VisualBasic": "(,10.4.32767]",

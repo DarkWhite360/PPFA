@@ -26,4 +26,8 @@
     <PackageReference Include="ReaLTaiizor" Version="3.8.2.1" />
   </ItemGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\Senac.ADS.PPFA.FinAntonio.Models1\Senac.ADS.PPFA.FinAntonio.Models1.csproj" />
+  </ItemGroup>
+
 </Project>

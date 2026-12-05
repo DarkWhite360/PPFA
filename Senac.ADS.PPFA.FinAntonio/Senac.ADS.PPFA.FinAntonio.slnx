@@ -1,4 +1,4 @@
 <Solution>
-  <Project Path="Senac.ADS.PPFA.FinAntonio.Models/Senac.ADS.PPFA.FinAntonio.Models.csproj" />
+  <Project Path="Senac.ADS.PPFA.FinAntonio.Models1/Senac.ADS.PPFA.FinAntonio.Models1.csproj" Id="4e00e066-c6eb-41ba-885b-a7ac41385396" />
   <Project Path="Senac.ADS.PPFA.FinAntonio.WinForms/Senac.ADS.PPFA.FinAntonio.WinForms.csproj" />
 </Solution>

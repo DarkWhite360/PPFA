@@ -10,3 +10,16 @@ C:\Git\PPFA\Senac.ADS.PPFA.SenacEduca\Senac.ADS.PPFA.SenacEduca.ViewModel\obj\De
 C:\Git\PPFA\Senac.ADS.PPFA.SenacEduca\Senac.ADS.PPFA.SenacEduca.ViewModel\obj\Debug\net10.0\refint\Senac.ADS.PPFA.SenacEduca.ViewModel.dll
 C:\Git\PPFA\Senac.ADS.PPFA.SenacEduca\Senac.ADS.PPFA.SenacEduca.ViewModel\obj\Debug\net10.0\Senac.ADS.PPFA.SenacEduca.ViewModel.pdb
 C:\Git\PPFA\Senac.ADS.PPFA.SenacEduca\Senac.ADS.PPFA.SenacEduca.ViewModel\obj\Debug\net10.0\ref\Senac.ADS.PPFA.SenacEduca.ViewModel.dll
+C:\Users\anton\OneDrive\Documentos\ADS\4º Semestre\PPFA\Senac.ADS.PPFA.SenacEduca\Senac.ADS.PPFA.SenacEduca.ViewModel\bin\Debug\net10.0\Senac.ADS.PPFA.SenacEduca.ViewModel.deps.json
+C:\Users\anton\OneDrive\Documentos\ADS\4º Semestre\PPFA\Senac.ADS.PPFA.SenacEduca\Senac.ADS.PPFA.SenacEduca.ViewModel\bin\Debug\net10.0\Senac.ADS.PPFA.SenacEduca.ViewModel.dll
+C:\Users\anton\OneDrive\Documentos\ADS\4º Semestre\PPFA\Senac.ADS.PPFA.SenacEduca\Senac.ADS.PPFA.SenacEduca.ViewModel\bin\Debug\net10.0\Senac.ADS.PPFA.SenacEduca.ViewModel.pdb
+C:\Users\anton\OneDrive\Documentos\ADS\4º Semestre\PPFA\Senac.ADS.PPFA.SenacEduca\Senac.ADS.PPFA.SenacEduca.ViewModel\obj\Debug\net10.0\Senac.ADS.PPFA.SenacEduca.ViewModel.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\anton\OneDrive\Documentos\ADS\4º Semestre\PPFA\Senac.ADS.PPFA.SenacEduca\Senac.ADS.PPFA.SenacEduca.ViewModel\obj\Debug\net10.0\Senac.ADS.PPFA.SenacEduca.ViewModel.AssemblyInfoInputs.cache
+C:\Users\anton\OneDrive\Documentos\ADS\4º Semestre\PPFA\Senac.ADS.PPFA.SenacEduca\Senac.ADS.PPFA.SenacEduca.ViewModel\obj\Debug\net10.0\Senac.ADS.PPFA.SenacEduca.ViewModel.AssemblyInfo.cs
+C:\Users\anton\OneDrive\Documentos\ADS\4º Semestre\PPFA\Senac.ADS.PPFA.SenacEduca\Senac.ADS.PPFA.SenacEduca.ViewModel\obj\Debug\net10.0\Senac.ADS.PPFA.SenacEduca.ViewModel.csproj.CoreCompileInputs.cache
+C:\Users\anton\OneDrive\Documentos\ADS\4º Semestre\PPFA\Senac.ADS.PPFA.SenacEduca\Senac.ADS.PPFA.SenacEduca.ViewModel\obj\Debug\net10.0\Senac.ADS.PPFA.SenacEduca.ViewModel.sourcelink.json
+C:\Users\anton\OneDrive\Documentos\ADS\4º Semestre\PPFA\Senac.ADS.PPFA.SenacEduca\Senac.ADS.PPFA.SenacEduca.ViewModel\obj\Debug\net10.0\Senac.ADS.PPFA.SenacEduca.ViewModel.dll
+C:\Users\anton\OneDrive\Documentos\ADS\4º Semestre\PPFA\Senac.ADS.PPFA.SenacEduca\Senac.ADS.PPFA.SenacEduca.ViewModel\obj\Debug\net10.0\refint\Senac.ADS.PPFA.SenacEduca.ViewModel.dll
+C:\Users\anton\OneDrive\Documentos\ADS\4º Semestre\PPFA\Senac.ADS.PPFA.SenacEduca\Senac.ADS.PPFA.SenacEduca.ViewModel\obj\Debug\net10.0\Senac.ADS.PPFA.SenacEduca.ViewModel.pdb
+C:\Users\anton\OneDrive\Documentos\ADS\4º Semestre\PPFA\Senac.ADS.PPFA.SenacEduca\Senac.ADS.PPFA.SenacEduca.ViewModel\obj\Debug\net10.0\ref\Senac.ADS.PPFA.SenacEduca.ViewModel.dll
+C:\Users\anton\OneDrive\Documentos\ADS\4º Semestre\PPFA\Senac.ADS.PPFA.SenacEduca\Senac.ADS.PPFA.SenacEduca.ViewModel\obj\Debug\net10.0\Senac.AD.BED5A301.Up2Date

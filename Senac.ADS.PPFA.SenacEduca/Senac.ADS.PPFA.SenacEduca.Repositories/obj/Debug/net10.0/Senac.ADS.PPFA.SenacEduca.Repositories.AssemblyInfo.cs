@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Senac.ADS.PPFA.SenacEduca.Repositories")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+38fb656ca003bd139da8f1fa3b30dfc9d409b678")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+43b15b0650fbc08c2696ef0d19be2c678a08346d")]
 [assembly: System.Reflection.AssemblyProductAttribute("Senac.ADS.PPFA.SenacEduca.Repositories")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Senac.ADS.PPFA.SenacEduca.Repositories")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

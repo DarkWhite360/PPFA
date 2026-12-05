@@ -16,3 +16,21 @@ C:\Git\PPFA\Senac.ADS.PPFA.SenacEduca\Senac.ADS.PPFA.SenacEduca.Repositories\obj
 C:\Git\PPFA\Senac.ADS.PPFA.SenacEduca\Senac.ADS.PPFA.SenacEduca.Repositories\obj\Debug\net10.0\Senac.ADS.PPFA.SenacEduca.Repositories.pdb
 C:\Git\PPFA\Senac.ADS.PPFA.SenacEduca\Senac.ADS.PPFA.SenacEduca.Repositories\obj\Debug\net10.0\Senac.ADS.PPFA.SenacEduca.Repositories.genruntimeconfig.cache
 C:\Git\PPFA\Senac.ADS.PPFA.SenacEduca\Senac.ADS.PPFA.SenacEduca.Repositories\obj\Debug\net10.0\ref\Senac.ADS.PPFA.SenacEduca.Repositories.dll
+C:\Users\anton\OneDrive\Documentos\ADS\4º Semestre\PPFA\Senac.ADS.PPFA.SenacEduca\Senac.ADS.PPFA.SenacEduca.Repositories\bin\Debug\net10.0\Senac.ADS.PPFA.SenacEduca.Repositories.deps.json
+C:\Users\anton\OneDrive\Documentos\ADS\4º Semestre\PPFA\Senac.ADS.PPFA.SenacEduca\Senac.ADS.PPFA.SenacEduca.Repositories\bin\Debug\net10.0\Senac.ADS.PPFA.SenacEduca.Repositories.runtimeconfig.json
+C:\Users\anton\OneDrive\Documentos\ADS\4º Semestre\PPFA\Senac.ADS.PPFA.SenacEduca\Senac.ADS.PPFA.SenacEduca.Repositories\bin\Debug\net10.0\Senac.ADS.PPFA.SenacEduca.Repositories.dll
+C:\Users\anton\OneDrive\Documentos\ADS\4º Semestre\PPFA\Senac.ADS.PPFA.SenacEduca\Senac.ADS.PPFA.SenacEduca.Repositories\bin\Debug\net10.0\Senac.ADS.PPFA.SenacEduca.Repositories.pdb
+C:\Users\anton\OneDrive\Documentos\ADS\4º Semestre\PPFA\Senac.ADS.PPFA.SenacEduca\Senac.ADS.PPFA.SenacEduca.Repositories\bin\Debug\net10.0\Senac.ADS.PPFA.SenacEduca.Model.dll
+C:\Users\anton\OneDrive\Documentos\ADS\4º Semestre\PPFA\Senac.ADS.PPFA.SenacEduca\Senac.ADS.PPFA.SenacEduca.Repositories\bin\Debug\net10.0\Senac.ADS.PPFA.SenacEduca.Model.pdb
+C:\Users\anton\OneDrive\Documentos\ADS\4º Semestre\PPFA\Senac.ADS.PPFA.SenacEduca\Senac.ADS.PPFA.SenacEduca.Repositories\obj\Debug\net10.0\Senac.ADS.PPFA.SenacEduca.Repositories.csproj.AssemblyReference.cache
+C:\Users\anton\OneDrive\Documentos\ADS\4º Semestre\PPFA\Senac.ADS.PPFA.SenacEduca\Senac.ADS.PPFA.SenacEduca.Repositories\obj\Debug\net10.0\Senac.ADS.PPFA.SenacEduca.Repositories.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\anton\OneDrive\Documentos\ADS\4º Semestre\PPFA\Senac.ADS.PPFA.SenacEduca\Senac.ADS.PPFA.SenacEduca.Repositories\obj\Debug\net10.0\Senac.ADS.PPFA.SenacEduca.Repositories.AssemblyInfoInputs.cache
+C:\Users\anton\OneDrive\Documentos\ADS\4º Semestre\PPFA\Senac.ADS.PPFA.SenacEduca\Senac.ADS.PPFA.SenacEduca.Repositories\obj\Debug\net10.0\Senac.ADS.PPFA.SenacEduca.Repositories.AssemblyInfo.cs
+C:\Users\anton\OneDrive\Documentos\ADS\4º Semestre\PPFA\Senac.ADS.PPFA.SenacEduca\Senac.ADS.PPFA.SenacEduca.Repositories\obj\Debug\net10.0\Senac.ADS.PPFA.SenacEduca.Repositories.csproj.CoreCompileInputs.cache
+C:\Users\anton\OneDrive\Documentos\ADS\4º Semestre\PPFA\Senac.ADS.PPFA.SenacEduca\Senac.ADS.PPFA.SenacEduca.Repositories\obj\Debug\net10.0\Senac.ADS.PPFA.SenacEduca.Repositories.sourcelink.json
+C:\Users\anton\OneDrive\Documentos\ADS\4º Semestre\PPFA\Senac.ADS.PPFA.SenacEduca\Senac.ADS.PPFA.SenacEduca.Repositories\obj\Debug\net10.0\Senac.AD.34D4D52E.Up2Date
+C:\Users\anton\OneDrive\Documentos\ADS\4º Semestre\PPFA\Senac.ADS.PPFA.SenacEduca\Senac.ADS.PPFA.SenacEduca.Repositories\obj\Debug\net10.0\Senac.ADS.PPFA.SenacEduca.Repositories.dll
+C:\Users\anton\OneDrive\Documentos\ADS\4º Semestre\PPFA\Senac.ADS.PPFA.SenacEduca\Senac.ADS.PPFA.SenacEduca.Repositories\obj\Debug\net10.0\refint\Senac.ADS.PPFA.SenacEduca.Repositories.dll
+C:\Users\anton\OneDrive\Documentos\ADS\4º Semestre\PPFA\Senac.ADS.PPFA.SenacEduca\Senac.ADS.PPFA.SenacEduca.Repositories\obj\Debug\net10.0\Senac.ADS.PPFA.SenacEduca.Repositories.pdb
+C:\Users\anton\OneDrive\Documentos\ADS\4º Semestre\PPFA\Senac.ADS.PPFA.SenacEduca\Senac.ADS.PPFA.SenacEduca.Repositories\obj\Debug\net10.0\Senac.ADS.PPFA.SenacEduca.Repositories.genruntimeconfig.cache
+C:\Users\anton\OneDrive\Documentos\ADS\4º Semestre\PPFA\Senac.ADS.PPFA.SenacEduca\Senac.ADS.PPFA.SenacEduca.Repositories\obj\Debug\net10.0\ref\Senac.ADS.PPFA.SenacEduca.Repositories.dll

@@ -752,6 +752,16 @@
         "build": {
           "buildTransitive/netcoreapp3.1/_._": {}
         }
+      },
+      "Senac.ADS.PPFA.FinAntonio.Models1/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v10.0",
+        "compile": {
+          "bin/placeholder/Senac.ADS.PPFA.FinAntonio.Models1.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/Senac.ADS.PPFA.FinAntonio.Models1.dll": {}
+        }
       }
     }
   },
@@ -1962,6 +1972,11 @@
         "system.composition.typedparts.nuspec",
         "useSharedDesignerContext.txt"
       ]
+    },
+    "Senac.ADS.PPFA.FinAntonio.Models1/1.0.0": {
+      "type": "project",
+      "path": "../Senac.ADS.PPFA.FinAntonio.Models1/Senac.ADS.PPFA.FinAntonio.Models1.csproj",
+      "msbuildProject": "../Senac.ADS.PPFA.FinAntonio.Models1/Senac.ADS.PPFA.FinAntonio.Models1.csproj"
     }
   },
   "projectFileDependencyGroups": {
@@ -1974,7 +1989,8 @@
       "Microsoft.Extensions.DependencyInjection >= 10.0.14",
       "Microsoft.Extensions.Options >= 10.0.14",
       "Pomelo.EntityFrameworkCore.MySql >= 8.0.3",
-      "ReaLTaiizor >= 3.8.2.1"
+      "ReaLTaiizor >= 3.8.2.1",
+      "Senac.ADS.PPFA.FinAntonio.Models1 >= 1.0.0"
     ]
   },
   "packageFolders": {
@@ -2010,7 +2026,11 @@
         "net10.0-windows": {
           "framework": "net10.0-windows7.0",
           "targetAlias": "net10.0-windows",
-          "projectReferences": {}
+          "projectReferences": {
+            "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4º Semestre\\PPFA\\Senac.ADS.PPFA.FinAntonio\\Senac.ADS.PPFA.FinAntonio.Models1\\Senac.ADS.PPFA.FinAntonio.Models1.csproj": {
+              "projectPath": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4º Semestre\\PPFA\\Senac.ADS.PPFA.FinAntonio\\Senac.ADS.PPFA.FinAntonio.Models1\\Senac.ADS.PPFA.FinAntonio.Models1.csproj"
+            }
+          }
         }
       },
       "warningProperties": {
