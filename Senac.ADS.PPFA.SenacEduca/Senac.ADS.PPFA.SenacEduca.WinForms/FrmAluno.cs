@@ -16,16 +16,32 @@ namespace Senac.ADS.PPFA.SenacEduca.WinForms
     {
         Aluno aluno;
         SenacEducaContext Context;
-        FrmAlunoLocalizar FrmAlunoLoc;
-        public FrmAluno(SenacEducaContext context, FrmAlunoLocalizar frmAlunoLocalizar)
+        FrmAlunoLocalizar FrmAlunoLoc; //
+
+        public FrmAluno(SenacEducaContext context, FrmAlunoLocalizar frmAlunoLocalizar) //
         {
             InitializeComponent();
             Context = context;
-            FrmAlunoLoc = frmAlunoLocalizar;
+            FrmAlunoLoc = frmAlunoLocalizar; //
         }
-        public FrmAluno()
+        private void CarregarDados()
         {
-            InitializeComponent();
+            txtCodigo.Text = aluno.Id.ToString();
+            txtNome.Text = aluno.Nome;
+            txtCPF.Text = aluno.CPF;
+            txtTelefone.Text = aluno.Telefone;
+
+            if (aluno.Turma is not null)
+            {
+                cboTurma.SelectedValue = aluno.TurmaId!;
+            }
+        }
+
+
+        private void FrmAluno1_Load(object sender, EventArgs e)
+        {
+            var turmas = Context.Turmas.ToList();
+            cboTurma.DataSource = turmas;
         }
 
         private void btnSalvar_Click(object sender, EventArgs e)
@@ -41,28 +57,14 @@ namespace Senac.ADS.PPFA.SenacEduca.WinForms
             aluno.CPF = txtCPF.Text;
             aluno.TurmaId = Convert.ToInt32(cboTurma.SelectedValue);
 
-
             Context.SaveChanges();
 
             CarregarDados();
         }
-        private void CarregarDados()
-        {
-            txtCodigo.Text = aluno.Id.ToString();
-            txtNome.Text = aluno.Nome;
-            txtCPF.Text = aluno.CPF;
-            txtTelefone.Text = aluno.Telefone;
 
-            if (aluno.Turma is not null)
-            {
-                cboTurma.SelectedValue = aluno.TurmaId!;
-            }
-        }
-
-        private void FrmAluno_Load(object sender, EventArgs e)
+        private void btnExcluir_Click(object sender, EventArgs e)
         {
-            var turmas = Context.Turmas.ToList();
-            cboTurma.DataSource = turmas;
+
         }
 
         private void btnLocalizar_Click(object sender, EventArgs e)

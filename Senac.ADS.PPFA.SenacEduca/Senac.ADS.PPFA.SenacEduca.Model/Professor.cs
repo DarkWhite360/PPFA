@@ -11,6 +11,5 @@ namespace Senac.ADS.PPFA.SenacEduca.Model
         public string? CPF { get; set; }
 
         public virtual ICollection<Grade>? Grades { get; set; }
-
     }
 }

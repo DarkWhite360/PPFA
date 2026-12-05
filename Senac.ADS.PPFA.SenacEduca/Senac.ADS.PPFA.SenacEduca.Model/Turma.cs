@@ -10,7 +10,6 @@ namespace Senac.ADS.PPFA.SenacEduca.Model
         public string? Periodo { get; set; }
 
         public virtual ICollection<Grade>? Grades { get; set; }
-
         public virtual ICollection<Aluno>? Alunos { get; set; }
     }
 }

@@ -35,10 +35,10 @@
             btnTurmaLista = new ReaLTaiizor.Controls.MaterialButton();
             txtTelefone = new ReaLTaiizor.Controls.MaterialMaskedTextBox();
             materialCard1 = new ReaLTaiizor.Controls.MaterialCard();
-            btnNovo = new ReaLTaiizor.Controls.MaterialButton();
-            btnSalvar = new ReaLTaiizor.Controls.MaterialButton();
-            btnExcluir = new ReaLTaiizor.Controls.MaterialButton();
             btnLocalizar = new ReaLTaiizor.Controls.MaterialButton();
+            btnExcluir = new ReaLTaiizor.Controls.MaterialButton();
+            btnSalvar = new ReaLTaiizor.Controls.MaterialButton();
+            btnNovo = new ReaLTaiizor.Controls.MaterialButton();
             materialCard1.SuspendLayout();
             SuspendLayout();
             // 
@@ -50,11 +50,11 @@
             txtCodigo.BackgroundImageLayout = ImageLayout.None;
             txtCodigo.CharacterCasing = CharacterCasing.Normal;
             txtCodigo.Depth = 0;
-            txtCodigo.Font = new Font("Microsoft Sans Serif", 16F, FontStyle.Regular, GraphicsUnit.Pixel);
+            txtCodigo.Font = new Font("Microsoft Sans Serif", 20F, FontStyle.Regular, GraphicsUnit.Pixel);
             txtCodigo.HideSelection = true;
             txtCodigo.Hint = "Código";
             txtCodigo.LeadingIcon = null;
-            txtCodigo.Location = new Point(6, 67);
+            txtCodigo.Location = new Point(6, 96);
             txtCodigo.MaxLength = 32767;
             txtCodigo.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.OUT;
             txtCodigo.Name = "txtCodigo";
@@ -66,7 +66,7 @@
             txtCodigo.SelectionLength = 0;
             txtCodigo.SelectionStart = 0;
             txtCodigo.ShortcutsEnabled = true;
-            txtCodigo.Size = new Size(250, 48);
+            txtCodigo.Size = new Size(231, 60);
             txtCodigo.TabIndex = 0;
             txtCodigo.TabStop = false;
             txtCodigo.Text = "0";
@@ -82,11 +82,12 @@
             txtNome.BackgroundImageLayout = ImageLayout.None;
             txtNome.CharacterCasing = CharacterCasing.Normal;
             txtNome.Depth = 0;
-            txtNome.Font = new Font("Microsoft Sans Serif", 16F, FontStyle.Regular, GraphicsUnit.Pixel);
+            txtNome.Font = new Font("Microsoft Sans Serif", 20F, FontStyle.Regular, GraphicsUnit.Pixel);
             txtNome.HideSelection = true;
             txtNome.Hint = "Nome";
+            txtNome.ImeMode = ImeMode.Off;
             txtNome.LeadingIcon = null;
-            txtNome.Location = new Point(6, 121);
+            txtNome.Location = new Point(6, 162);
             txtNome.MaxLength = 32767;
             txtNome.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.OUT;
             txtNome.Name = "txtNome";
@@ -98,7 +99,7 @@
             txtNome.SelectionLength = 0;
             txtNome.SelectionStart = 0;
             txtNome.ShortcutsEnabled = true;
-            txtNome.Size = new Size(625, 48);
+            txtNome.Size = new Size(576, 60);
             txtNome.TabIndex = 1;
             txtNome.TabStop = false;
             txtNome.TextAlign = HorizontalAlignment.Left;
@@ -114,13 +115,13 @@
             txtCPF.BeepOnError = false;
             txtCPF.CutCopyMaskFormat = MaskFormat.IncludeLiterals;
             txtCPF.Depth = 0;
-            txtCPF.Font = new Font("Microsoft Sans Serif", 16F, FontStyle.Regular, GraphicsUnit.Pixel);
+            txtCPF.Font = new Font("Microsoft Sans Serif", 20F, FontStyle.Regular, GraphicsUnit.Pixel);
             txtCPF.HidePromptOnLeave = false;
             txtCPF.HideSelection = true;
             txtCPF.Hint = "CPF";
             txtCPF.InsertKeyMode = InsertKeyMode.Default;
             txtCPF.LeadingIcon = null;
-            txtCPF.Location = new Point(6, 175);
+            txtCPF.Location = new Point(6, 228);
             txtCPF.Mask = "000,000,000-00";
             txtCPF.MaxLength = 32767;
             txtCPF.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.OUT;
@@ -137,7 +138,7 @@
             txtCPF.SelectionLength = 0;
             txtCPF.SelectionStart = 0;
             txtCPF.ShortcutsEnabled = true;
-            txtCPF.Size = new Size(250, 48);
+            txtCPF.Size = new Size(191, 60);
             txtCPF.SkipLiterals = true;
             txtCPF.TabIndex = 2;
             txtCPF.TabStop = false;
@@ -155,23 +156,23 @@
             cboTurma.Depth = 0;
             cboTurma.DisplayMember = "Descricao";
             cboTurma.DrawMode = DrawMode.OwnerDrawVariable;
-            cboTurma.DropDownHeight = 174;
+            cboTurma.DropDownHeight = 218;
             cboTurma.DropDownStyle = ComboBoxStyle.DropDownList;
             cboTurma.DropDownWidth = 121;
-            cboTurma.Font = new Font("Microsoft Sans Serif", 14F, FontStyle.Bold, GraphicsUnit.Pixel);
+            cboTurma.Font = new Font("Microsoft Sans Serif", 17.5F, FontStyle.Bold, GraphicsUnit.Pixel);
             cboTurma.ForeColor = Color.FromArgb(222, 0, 0, 0);
             cboTurma.FormattingEnabled = true;
             cboTurma.Hint = "Turma";
             cboTurma.IntegralHeight = false;
-            cboTurma.ItemHeight = 43;
-            cboTurma.Location = new Point(288, 175);
+            cboTurma.ItemHeight = 54;
+            cboTurma.Location = new Point(203, 228);
             cboTurma.MaxDropDownItems = 4;
             cboTurma.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.OUT;
             cboTurma.Name = "cboTurma";
-            cboTurma.Size = new Size(199, 49);
+            cboTurma.Size = new Size(291, 60);
             cboTurma.StartIndex = 0;
             cboTurma.TabIndex = 3;
-            cboTurma.ValueMember = "ID";
+            cboTurma.ValueMember = "Id";
             // 
             // btnTurmaLista
             // 
@@ -182,12 +183,12 @@
             btnTurmaLista.HighEmphasis = true;
             btnTurmaLista.Icon = null;
             btnTurmaLista.IconType = ReaLTaiizor.Controls.MaterialButton.MaterialIconType.Rebase;
-            btnTurmaLista.Location = new Point(503, 174);
+            btnTurmaLista.Location = new Point(501, 228);
             btnTurmaLista.Margin = new Padding(0);
             btnTurmaLista.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.HOVER;
             btnTurmaLista.Name = "btnTurmaLista";
             btnTurmaLista.NoAccentTextColor = Color.Empty;
-            btnTurmaLista.Size = new Size(53, 49);
+            btnTurmaLista.Size = new Size(80, 60);
             btnTurmaLista.TabIndex = 4;
             btnTurmaLista.Text = "...";
             btnTurmaLista.Type = ReaLTaiizor.Controls.MaterialButton.MaterialButtonType.Contained;
@@ -203,14 +204,14 @@
             txtTelefone.BeepOnError = false;
             txtTelefone.CutCopyMaskFormat = MaskFormat.IncludeLiterals;
             txtTelefone.Depth = 0;
-            txtTelefone.Font = new Font("Microsoft Sans Serif", 16F, FontStyle.Regular, GraphicsUnit.Pixel);
+            txtTelefone.Font = new Font("Microsoft Sans Serif", 20F, FontStyle.Regular, GraphicsUnit.Pixel);
             txtTelefone.HidePromptOnLeave = false;
             txtTelefone.HideSelection = true;
             txtTelefone.Hint = "Telefone";
             txtTelefone.InsertKeyMode = InsertKeyMode.Default;
             txtTelefone.LeadingIcon = null;
-            txtTelefone.Location = new Point(6, 255);
-            txtTelefone.Mask = "(00)00000-0000";
+            txtTelefone.Location = new Point(6, 294);
+            txtTelefone.Mask = "(00) 00000-0000";
             txtTelefone.MaxLength = 32767;
             txtTelefone.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.OUT;
             txtTelefone.Name = "txtTelefone";
@@ -226,11 +227,11 @@
             txtTelefone.SelectionLength = 0;
             txtTelefone.SelectionStart = 0;
             txtTelefone.ShortcutsEnabled = true;
-            txtTelefone.Size = new Size(250, 48);
+            txtTelefone.Size = new Size(191, 60);
             txtTelefone.SkipLiterals = true;
             txtTelefone.TabIndex = 5;
             txtTelefone.TabStop = false;
-            txtTelefone.Text = "(  )     -";
+            txtTelefone.Text = "(  )      -";
             txtTelefone.TextAlign = HorizontalAlignment.Left;
             txtTelefone.TextMaskFormat = MaskFormat.IncludeLiterals;
             txtTelefone.TrailingIcon = null;
@@ -240,83 +241,19 @@
             // materialCard1
             // 
             materialCard1.BackColor = Color.FromArgb(255, 255, 255);
-            materialCard1.Controls.Add(btnNovo);
-            materialCard1.Controls.Add(btnSalvar);
-            materialCard1.Controls.Add(btnExcluir);
             materialCard1.Controls.Add(btnLocalizar);
+            materialCard1.Controls.Add(btnExcluir);
+            materialCard1.Controls.Add(btnSalvar);
+            materialCard1.Controls.Add(btnNovo);
             materialCard1.Depth = 0;
             materialCard1.ForeColor = Color.FromArgb(222, 0, 0, 0);
-            materialCard1.Location = new Point(6, 333);
-            materialCard1.Margin = new Padding(14);
+            materialCard1.Location = new Point(6, 404);
+            materialCard1.Margin = new Padding(17);
             materialCard1.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.HOVER;
             materialCard1.Name = "materialCard1";
-            materialCard1.Padding = new Padding(14);
-            materialCard1.Size = new Size(625, 100);
+            materialCard1.Padding = new Padding(17);
+            materialCard1.Size = new Size(575, 64);
             materialCard1.TabIndex = 6;
-            // 
-            // btnNovo
-            // 
-            btnNovo.AutoSize = false;
-            btnNovo.AutoSizeMode = AutoSizeMode.GrowAndShrink;
-            btnNovo.Density = ReaLTaiizor.Controls.MaterialButton.MaterialButtonDensity.Default;
-            btnNovo.Depth = 0;
-            btnNovo.HighEmphasis = true;
-            btnNovo.Icon = null;
-            btnNovo.IconType = ReaLTaiizor.Controls.MaterialButton.MaterialIconType.Rebase;
-            btnNovo.Location = new Point(27, 26);
-            btnNovo.Margin = new Padding(0);
-            btnNovo.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.HOVER;
-            btnNovo.Name = "btnNovo";
-            btnNovo.NoAccentTextColor = Color.Empty;
-            btnNovo.Size = new Size(108, 49);
-            btnNovo.TabIndex = 8;
-            btnNovo.Text = "NOVO";
-            btnNovo.Type = ReaLTaiizor.Controls.MaterialButton.MaterialButtonType.Contained;
-            btnNovo.UseAccentColor = false;
-            btnNovo.UseVisualStyleBackColor = true;
-            // 
-            // btnSalvar
-            // 
-            btnSalvar.AutoSize = false;
-            btnSalvar.AutoSizeMode = AutoSizeMode.GrowAndShrink;
-            btnSalvar.Density = ReaLTaiizor.Controls.MaterialButton.MaterialButtonDensity.Default;
-            btnSalvar.Depth = 0;
-            btnSalvar.HighEmphasis = true;
-            btnSalvar.Icon = null;
-            btnSalvar.IconType = ReaLTaiizor.Controls.MaterialButton.MaterialIconType.Rebase;
-            btnSalvar.Location = new Point(159, 26);
-            btnSalvar.Margin = new Padding(0);
-            btnSalvar.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.HOVER;
-            btnSalvar.Name = "btnSalvar";
-            btnSalvar.NoAccentTextColor = Color.Empty;
-            btnSalvar.Size = new Size(108, 49);
-            btnSalvar.TabIndex = 7;
-            btnSalvar.Text = "SALVAR";
-            btnSalvar.Type = ReaLTaiizor.Controls.MaterialButton.MaterialButtonType.Contained;
-            btnSalvar.UseAccentColor = false;
-            btnSalvar.UseVisualStyleBackColor = true;
-            btnSalvar.Click += btnSalvar_Click;
-            // 
-            // btnExcluir
-            // 
-            btnExcluir.AutoSize = false;
-            btnExcluir.AutoSizeMode = AutoSizeMode.GrowAndShrink;
-            btnExcluir.Density = ReaLTaiizor.Controls.MaterialButton.MaterialButtonDensity.Default;
-            btnExcluir.Depth = 0;
-            btnExcluir.HighEmphasis = true;
-            btnExcluir.Icon = null;
-            btnExcluir.IconType = ReaLTaiizor.Controls.MaterialButton.MaterialIconType.Rebase;
-            btnExcluir.Location = new Point(295, 26);
-            btnExcluir.Margin = new Padding(0);
-            btnExcluir.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.HOVER;
-            btnExcluir.Name = "btnExcluir";
-            btnExcluir.NoAccentTextColor = Color.Empty;
-            btnExcluir.Size = new Size(108, 49);
-            btnExcluir.TabIndex = 6;
-            btnExcluir.Text = "EXCLUIR";
-            btnExcluir.Type = ReaLTaiizor.Controls.MaterialButton.MaterialButtonType.Contained;
-            btnExcluir.UseAccentColor = false;
-            btnExcluir.UseVisualStyleBackColor = true;
             // 
             // btnLocalizar
             // 
@@ -327,24 +264,89 @@
             btnLocalizar.HighEmphasis = true;
             btnLocalizar.Icon = null;
             btnLocalizar.IconType = ReaLTaiizor.Controls.MaterialButton.MaterialIconType.Rebase;
-            btnLocalizar.Location = new Point(429, 26);
+            btnLocalizar.Location = new Point(450, 8);
             btnLocalizar.Margin = new Padding(0);
             btnLocalizar.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.HOVER;
             btnLocalizar.Name = "btnLocalizar";
             btnLocalizar.NoAccentTextColor = Color.Empty;
-            btnLocalizar.Size = new Size(109, 49);
-            btnLocalizar.TabIndex = 5;
-            btnLocalizar.Text = "LOCALIZAR";
+            btnLocalizar.Size = new Size(117, 50);
+            btnLocalizar.TabIndex = 12;
+            btnLocalizar.Text = "Localizar";
             btnLocalizar.Type = ReaLTaiizor.Controls.MaterialButton.MaterialButtonType.Contained;
             btnLocalizar.UseAccentColor = false;
             btnLocalizar.UseVisualStyleBackColor = true;
             btnLocalizar.Click += btnLocalizar_Click;
             // 
+            // btnExcluir
+            // 
+            btnExcluir.AutoSize = false;
+            btnExcluir.AutoSizeMode = AutoSizeMode.GrowAndShrink;
+            btnExcluir.Density = ReaLTaiizor.Controls.MaterialButton.MaterialButtonDensity.Default;
+            btnExcluir.Depth = 0;
+            btnExcluir.HighEmphasis = true;
+            btnExcluir.Icon = null;
+            btnExcluir.IconType = ReaLTaiizor.Controls.MaterialButton.MaterialIconType.Rebase;
+            btnExcluir.Location = new Point(263, 8);
+            btnExcluir.Margin = new Padding(0);
+            btnExcluir.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.HOVER;
+            btnExcluir.Name = "btnExcluir";
+            btnExcluir.NoAccentTextColor = Color.Empty;
+            btnExcluir.Size = new Size(117, 50);
+            btnExcluir.TabIndex = 11;
+            btnExcluir.Text = "Excluir";
+            btnExcluir.Type = ReaLTaiizor.Controls.MaterialButton.MaterialButtonType.Contained;
+            btnExcluir.UseAccentColor = false;
+            btnExcluir.UseVisualStyleBackColor = true;
+            btnExcluir.Click += btnExcluir_Click;
+            // 
+            // btnSalvar
+            // 
+            btnSalvar.AutoSize = false;
+            btnSalvar.AutoSizeMode = AutoSizeMode.GrowAndShrink;
+            btnSalvar.Density = ReaLTaiizor.Controls.MaterialButton.MaterialButtonDensity.Default;
+            btnSalvar.Depth = 0;
+            btnSalvar.HighEmphasis = true;
+            btnSalvar.Icon = null;
+            btnSalvar.IconType = ReaLTaiizor.Controls.MaterialButton.MaterialIconType.Rebase;
+            btnSalvar.Location = new Point(136, 8);
+            btnSalvar.Margin = new Padding(0);
+            btnSalvar.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.HOVER;
+            btnSalvar.Name = "btnSalvar";
+            btnSalvar.NoAccentTextColor = Color.Empty;
+            btnSalvar.Size = new Size(117, 50);
+            btnSalvar.TabIndex = 10;
+            btnSalvar.Text = "Salvar";
+            btnSalvar.Type = ReaLTaiizor.Controls.MaterialButton.MaterialButtonType.Contained;
+            btnSalvar.UseAccentColor = false;
+            btnSalvar.UseVisualStyleBackColor = true;
+            btnSalvar.Click += btnSalvar_Click;
+            // 
+            // btnNovo
+            // 
+            btnNovo.AutoSize = false;
+            btnNovo.AutoSizeMode = AutoSizeMode.GrowAndShrink;
+            btnNovo.Density = ReaLTaiizor.Controls.MaterialButton.MaterialButtonDensity.Default;
+            btnNovo.Depth = 0;
+            btnNovo.HighEmphasis = true;
+            btnNovo.Icon = null;
+            btnNovo.IconType = ReaLTaiizor.Controls.MaterialButton.MaterialIconType.Rebase;
+            btnNovo.Location = new Point(8, 8);
+            btnNovo.Margin = new Padding(0);
+            btnNovo.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.HOVER;
+            btnNovo.Name = "btnNovo";
+            btnNovo.NoAccentTextColor = Color.Empty;
+            btnNovo.Size = new Size(117, 50);
+            btnNovo.TabIndex = 7;
+            btnNovo.Text = "Novo";
+            btnNovo.Type = ReaLTaiizor.Controls.MaterialButton.MaterialButtonType.Contained;
+            btnNovo.UseAccentColor = false;
+            btnNovo.UseVisualStyleBackColor = true;
+            // 
             // FrmAluno
             // 
-            AutoScaleDimensions = new SizeF(7F, 15F);
+            AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(642, 450);
+            ClientSize = new Size(588, 475);
             Controls.Add(materialCard1);
             Controls.Add(txtTelefone);
             Controls.Add(btnTurmaLista);
@@ -354,7 +356,7 @@
             Controls.Add(txtCodigo);
             Name = "FrmAluno";
             Text = "Aluno - Cadastro";
-            Load += FrmAluno_Load;
+            Load += FrmAluno1_Load;
             materialCard1.ResumeLayout(false);
             ResumeLayout(false);
         }
@@ -368,9 +370,9 @@
         private ReaLTaiizor.Controls.MaterialButton btnTurmaLista;
         private ReaLTaiizor.Controls.MaterialMaskedTextBox txtTelefone;
         private ReaLTaiizor.Controls.MaterialCard materialCard1;
-        private ReaLTaiizor.Controls.MaterialButton btnNovo;
-        private ReaLTaiizor.Controls.MaterialButton btnSalvar;
-        private ReaLTaiizor.Controls.MaterialButton btnExcluir;
         private ReaLTaiizor.Controls.MaterialButton btnLocalizar;
+        private ReaLTaiizor.Controls.MaterialButton btnExcluir;
+        private ReaLTaiizor.Controls.MaterialButton btnSalvar;
+        private ReaLTaiizor.Controls.MaterialButton btnNovo;
     }
 }

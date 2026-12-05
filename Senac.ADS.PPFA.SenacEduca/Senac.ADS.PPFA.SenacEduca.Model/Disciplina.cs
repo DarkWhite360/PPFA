@@ -9,6 +9,6 @@ namespace Senac.ADS.PPFA.SenacEduca.Model
         public string? Descricao { get; set; }
         public int? CargaHoraria { get; set; }
 
-        public virtual ICollection<Grade>? Grades {  get; set; }
+        public virtual ICollection<Grade>? Grades { get; set; }
     }
 }

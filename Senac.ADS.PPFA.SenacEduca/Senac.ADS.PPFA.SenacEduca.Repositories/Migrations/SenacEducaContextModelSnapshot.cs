@@ -76,7 +76,7 @@ namespace Senac.ADS.PPFA.SenacEduca.Repositories.Migrations
 
                     b.HasKey("Id");
 
-                    b.ToTable("Disciplina");
+                    b.ToTable("Disciplinas");
                 });
 
             modelBuilder.Entity("Senac.ADS.PPFA.SenacEduca.Model.Grade", b =>
@@ -90,7 +90,7 @@ namespace Senac.ADS.PPFA.SenacEduca.Repositories.Migrations
 
                     b.Property<int?>("DisciplinaId")
                         .HasColumnType("int")
-                        .HasColumnName("disicplinaid");
+                        .HasColumnName("disciplinaid");
 
                     b.Property<int?>("ProfessorId")
                         .HasColumnType("int")
