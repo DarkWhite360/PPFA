@@ -75,6 +75,7 @@
             btnListar.Type = ReaLTaiizor.Controls.MaterialButton.MaterialButtonType.Contained;
             btnListar.UseAccentColor = false;
             btnListar.UseVisualStyleBackColor = true;
+            btnListar.Click += btnListar_Click;
             // 
             // btnInativar
             // 
@@ -95,6 +96,7 @@
             btnInativar.Type = ReaLTaiizor.Controls.MaterialButton.MaterialButtonType.Contained;
             btnInativar.UseAccentColor = false;
             btnInativar.UseVisualStyleBackColor = true;
+            btnInativar.Click += btnInativar_Click;
             // 
             // btnSalvar
             // 
@@ -115,6 +117,7 @@
             btnSalvar.Type = ReaLTaiizor.Controls.MaterialButton.MaterialButtonType.Contained;
             btnSalvar.UseAccentColor = false;
             btnSalvar.UseVisualStyleBackColor = true;
+            btnSalvar.Click += btnSalvar_Click;
             // 
             // btnNovo
             // 
@@ -135,6 +138,7 @@
             btnNovo.Type = ReaLTaiizor.Controls.MaterialButton.MaterialButtonType.Contained;
             btnNovo.UseAccentColor = false;
             btnNovo.UseVisualStyleBackColor = true;
+            btnNovo.Click += btnNovo_Click;
             // 
             // txtCodigo
             // 
