@@ -19,6 +19,8 @@ namespace Senac.ADS.PPFA.FinAntonio.WinForms
             // Registra o formulário
             services.AddTransient<FrmPessoa>();
             services.AddTransient<FrmPessoaLista>();
+            services.AddTransient<FrmConta>();
+            services.AddTransient<FrmContaLista>();
 
             services.AddTransient<IbgeService>();
 
@@ -28,7 +30,7 @@ namespace Senac.ADS.PPFA.FinAntonio.WinForms
             using var scope = serviceProvider.CreateScope();
 
             // Resolve o formulário e suas dependências automaticamente
-            var form = scope.ServiceProvider.GetRequiredService<FrmPessoa>();
+            var form = scope.ServiceProvider.GetRequiredService<FrmConta>();
 
             Application.Run(form);
         }

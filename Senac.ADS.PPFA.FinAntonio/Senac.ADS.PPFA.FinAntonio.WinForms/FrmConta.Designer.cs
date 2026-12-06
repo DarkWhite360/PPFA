@@ -41,6 +41,7 @@
             btnInativar = new ReaLTaiizor.Controls.MaterialButton();
             btnSalvar = new ReaLTaiizor.Controls.MaterialButton();
             btnNovo = new ReaLTaiizor.Controls.MaterialButton();
+            cboPessoa = new ReaLTaiizor.Controls.MaterialComboBox();
             materialCard1.SuspendLayout();
             SuspendLayout();
             // 
@@ -357,6 +358,7 @@
             btnListar.Type = ReaLTaiizor.Controls.MaterialButton.MaterialButtonType.Contained;
             btnListar.UseAccentColor = false;
             btnListar.UseVisualStyleBackColor = true;
+            btnListar.Click += btnListar_Click;
             // 
             // btnInativar
             // 
@@ -377,6 +379,7 @@
             btnInativar.Type = ReaLTaiizor.Controls.MaterialButton.MaterialButtonType.Contained;
             btnInativar.UseAccentColor = false;
             btnInativar.UseVisualStyleBackColor = true;
+            btnInativar.Click += btnInativar_Click;
             // 
             // btnSalvar
             // 
@@ -397,6 +400,7 @@
             btnSalvar.Type = ReaLTaiizor.Controls.MaterialButton.MaterialButtonType.Contained;
             btnSalvar.UseAccentColor = false;
             btnSalvar.UseVisualStyleBackColor = true;
+            btnSalvar.Click += btnSalvar_Click;
             // 
             // btnNovo
             // 
@@ -417,12 +421,37 @@
             btnNovo.Type = ReaLTaiizor.Controls.MaterialButton.MaterialButtonType.Contained;
             btnNovo.UseAccentColor = false;
             btnNovo.UseVisualStyleBackColor = true;
+            btnNovo.Click += btnNovo_Click;
+            // 
+            // cboPessoa
+            // 
+            cboPessoa.AutoResize = false;
+            cboPessoa.BackColor = Color.FromArgb(255, 255, 255);
+            cboPessoa.Depth = 0;
+            cboPessoa.DrawMode = DrawMode.OwnerDrawVariable;
+            cboPessoa.DropDownHeight = 174;
+            cboPessoa.DropDownStyle = ComboBoxStyle.DropDownList;
+            cboPessoa.DropDownWidth = 121;
+            cboPessoa.Font = new Font("Microsoft Sans Serif", 14F, FontStyle.Bold, GraphicsUnit.Pixel);
+            cboPessoa.ForeColor = Color.FromArgb(222, 0, 0, 0);
+            cboPessoa.FormattingEnabled = true;
+            cboPessoa.Hint = "Titular da Conta";
+            cboPessoa.IntegralHeight = false;
+            cboPessoa.ItemHeight = 43;
+            cboPessoa.Location = new Point(274, 68);
+            cboPessoa.MaxDropDownItems = 4;
+            cboPessoa.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.OUT;
+            cboPessoa.Name = "cboPessoa";
+            cboPessoa.Size = new Size(167, 49);
+            cboPessoa.StartIndex = 0;
+            cboPessoa.TabIndex = 9;
             // 
             // FrmConta
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(926, 520);
+            Controls.Add(cboPessoa);
             Controls.Add(materialCard1);
             Controls.Add(txtGerente);
             Controls.Add(txtSaldoInicial);
@@ -454,5 +483,6 @@
         private ReaLTaiizor.Controls.MaterialButton btnInativar;
         private ReaLTaiizor.Controls.MaterialButton btnSalvar;
         private ReaLTaiizor.Controls.MaterialButton btnNovo;
+        private ReaLTaiizor.Controls.MaterialComboBox cboPessoa;
     }
 }

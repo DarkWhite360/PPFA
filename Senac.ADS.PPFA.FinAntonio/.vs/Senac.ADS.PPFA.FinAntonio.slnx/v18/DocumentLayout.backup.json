@@ -3,44 +3,24 @@
   "WorkspaceRootPath": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4\u00BA Semestre\\PPFA\\Senac.ADS.PPFA.FinAntonio\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{8D969126-1F01-4E90-A516-6B056CE029EA}|Senac.ADS.PPFA.FinAntonio.WinForms\\Senac.ADS.PPFA.FinAntonio.WinForms.csproj|c:\\users\\anton\\onedrive\\documentos\\ads\\4\u00BA semestre\\ppfa\\senac.ads.ppfa.finantonio\\senac.ads.ppfa.finantonio.winforms\\frmconta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8D969126-1F01-4E90-A516-6B056CE029EA}|Senac.ADS.PPFA.FinAntonio.WinForms\\Senac.ADS.PPFA.FinAntonio.WinForms.csproj|solutionrelative:senac.ads.ppfa.finantonio.winforms\\frmconta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{8D969126-1F01-4E90-A516-6B056CE029EA}|Senac.ADS.PPFA.FinAntonio.WinForms\\Senac.ADS.PPFA.FinAntonio.WinForms.csproj|c:\\users\\anton\\onedrive\\documentos\\ads\\4\u00BA semestre\\ppfa\\senac.ads.ppfa.finantonio\\senac.ads.ppfa.finantonio.winforms\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{8D969126-1F01-4E90-A516-6B056CE029EA}|Senac.ADS.PPFA.FinAntonio.WinForms\\Senac.ADS.PPFA.FinAntonio.WinForms.csproj|solutionrelative:senac.ads.ppfa.finantonio.winforms\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8D969126-1F01-4E90-A516-6B056CE029EA}|Senac.ADS.PPFA.FinAntonio.WinForms\\Senac.ADS.PPFA.FinAntonio.WinForms.csproj|c:\\users\\anton\\onedrive\\documentos\\ads\\4\u00BA semestre\\ppfa\\senac.ads.ppfa.finantonio\\senac.ads.ppfa.finantonio.winforms\\frmpessoa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{8D969126-1F01-4E90-A516-6B056CE029EA}|Senac.ADS.PPFA.FinAntonio.WinForms\\Senac.ADS.PPFA.FinAntonio.WinForms.csproj|solutionrelative:senac.ads.ppfa.finantonio.winforms\\frmpessoa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{8D969126-1F01-4E90-A516-6B056CE029EA}|Senac.ADS.PPFA.FinAntonio.WinForms\\Senac.ADS.PPFA.FinAntonio.WinForms.csproj|c:\\users\\anton\\onedrive\\documentos\\ads\\4\u00BA semestre\\ppfa\\senac.ads.ppfa.finantonio\\senac.ads.ppfa.finantonio.winforms\\frmcontalista.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8D969126-1F01-4E90-A516-6B056CE029EA}|Senac.ADS.PPFA.FinAntonio.WinForms\\Senac.ADS.PPFA.FinAntonio.WinForms.csproj|solutionrelative:senac.ads.ppfa.finantonio.winforms\\frmcontalista.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8D969126-1F01-4E90-A516-6B056CE029EA}|Senac.ADS.PPFA.FinAntonio.WinForms\\Senac.ADS.PPFA.FinAntonio.WinForms.csproj|c:\\users\\anton\\onedrive\\documentos\\ads\\4\u00BA semestre\\ppfa\\senac.ads.ppfa.finantonio\\senac.ads.ppfa.finantonio.winforms\\frmpessoa.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8D969126-1F01-4E90-A516-6B056CE029EA}|Senac.ADS.PPFA.FinAntonio.WinForms\\Senac.ADS.PPFA.FinAntonio.WinForms.csproj|solutionrelative:senac.ads.ppfa.finantonio.winforms\\frmpessoa.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{8D969126-1F01-4E90-A516-6B056CE029EA}|Senac.ADS.PPFA.FinAntonio.WinForms\\Senac.ADS.PPFA.FinAntonio.WinForms.csproj|c:\\users\\anton\\onedrive\\documentos\\ads\\4\u00BA semestre\\ppfa\\senac.ads.ppfa.finantonio\\senac.ads.ppfa.finantonio.winforms\\frmcontalista.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8D969126-1F01-4E90-A516-6B056CE029EA}|Senac.ADS.PPFA.FinAntonio.WinForms\\Senac.ADS.PPFA.FinAntonio.WinForms.csproj|solutionrelative:senac.ads.ppfa.finantonio.winforms\\frmcontalista.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8D969126-1F01-4E90-A516-6B056CE029EA}|Senac.ADS.PPFA.FinAntonio.WinForms\\Senac.ADS.PPFA.FinAntonio.WinForms.csproj|c:\\users\\anton\\onedrive\\documentos\\ads\\4\u00BA semestre\\ppfa\\senac.ads.ppfa.finantonio\\senac.ads.ppfa.finantonio.winforms\\frmpessoa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8D969126-1F01-4E90-A516-6B056CE029EA}|Senac.ADS.PPFA.FinAntonio.WinForms\\Senac.ADS.PPFA.FinAntonio.WinForms.csproj|solutionrelative:senac.ads.ppfa.finantonio.winforms\\frmpessoa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{8D969126-1F01-4E90-A516-6B056CE029EA}|Senac.ADS.PPFA.FinAntonio.WinForms\\Senac.ADS.PPFA.FinAntonio.WinForms.csproj|c:\\users\\anton\\onedrive\\documentos\\ads\\4\u00BA semestre\\ppfa\\senac.ads.ppfa.finantonio\\senac.ads.ppfa.finantonio.winforms\\services\\ibgeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8D969126-1F01-4E90-A516-6B056CE029EA}|Senac.ADS.PPFA.FinAntonio.WinForms\\Senac.ADS.PPFA.FinAntonio.WinForms.csproj|solutionrelative:senac.ads.ppfa.finantonio.winforms\\services\\ibgeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{8D969126-1F01-4E90-A516-6B056CE029EA}|Senac.ADS.PPFA.FinAntonio.WinForms\\Senac.ADS.PPFA.FinAntonio.WinForms.csproj|c:\\users\\anton\\onedrive\\documentos\\ads\\4\u00BA semestre\\ppfa\\senac.ads.ppfa.finantonio\\senac.ads.ppfa.finantonio.winforms\\dtos\\ibgemunicipio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8D969126-1F01-4E90-A516-6B056CE029EA}|Senac.ADS.PPFA.FinAntonio.WinForms\\Senac.ADS.PPFA.FinAntonio.WinForms.csproj|solutionrelative:senac.ads.ppfa.finantonio.winforms\\dtos\\ibgemunicipio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{8D969126-1F01-4E90-A516-6B056CE029EA}|Senac.ADS.PPFA.FinAntonio.WinForms\\Senac.ADS.PPFA.FinAntonio.WinForms.csproj|c:\\users\\anton\\onedrive\\documentos\\ads\\4\u00BA semestre\\ppfa\\senac.ads.ppfa.finantonio\\senac.ads.ppfa.finantonio.winforms\\dtos\\ibgeestado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8D969126-1F01-4E90-A516-6B056CE029EA}|Senac.ADS.PPFA.FinAntonio.WinForms\\Senac.ADS.PPFA.FinAntonio.WinForms.csproj|solutionrelative:senac.ads.ppfa.finantonio.winforms\\dtos\\ibgeestado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{8D969126-1F01-4E90-A516-6B056CE029EA}|Senac.ADS.PPFA.FinAntonio.WinForms\\Senac.ADS.PPFA.FinAntonio.WinForms.csproj|c:\\users\\anton\\onedrive\\documentos\\ads\\4\u00BA semestre\\ppfa\\senac.ads.ppfa.finantonio\\senac.ads.ppfa.finantonio.winforms\\senac.ads.ppfa.finantonio.winforms.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{8D969126-1F01-4E90-A516-6B056CE029EA}|Senac.ADS.PPFA.FinAntonio.WinForms\\Senac.ADS.PPFA.FinAntonio.WinForms.csproj|solutionrelative:senac.ads.ppfa.finantonio.winforms\\senac.ads.ppfa.finantonio.winforms.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{8038BEC7-041D-4FF1-953E-00612F0D89AB}|Senac.ADS.PPFA.FinAntonio.Infrastructure\\Senac.ADS.PPFA.FinAntonio.Infrastructure.csproj|c:\\users\\anton\\onedrive\\documentos\\ads\\4\u00BA semestre\\ppfa\\senac.ads.ppfa.finantonio\\senac.ads.ppfa.finantonio.infrastructure\\repositories\\interfaces\\ipessoarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8038BEC7-041D-4FF1-953E-00612F0D89AB}|Senac.ADS.PPFA.FinAntonio.Infrastructure\\Senac.ADS.PPFA.FinAntonio.Infrastructure.csproj|solutionrelative:senac.ads.ppfa.finantonio.infrastructure\\repositories\\interfaces\\ipessoarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{8038BEC7-041D-4FF1-953E-00612F0D89AB}|Senac.ADS.PPFA.FinAntonio.Infrastructure\\Senac.ADS.PPFA.FinAntonio.Infrastructure.csproj|c:\\users\\anton\\onedrive\\documentos\\ads\\4\u00BA semestre\\ppfa\\senac.ads.ppfa.finantonio\\senac.ads.ppfa.finantonio.infrastructure\\repositories\\pessoarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8038BEC7-041D-4FF1-953E-00612F0D89AB}|Senac.ADS.PPFA.FinAntonio.Infrastructure\\Senac.ADS.PPFA.FinAntonio.Infrastructure.csproj|solutionrelative:senac.ads.ppfa.finantonio.infrastructure\\repositories\\pessoarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{8D969126-1F01-4E90-A516-6B056CE029EA}|Senac.ADS.PPFA.FinAntonio.WinForms\\Senac.ADS.PPFA.FinAntonio.WinForms.csproj|c:\\users\\anton\\onedrive\\documentos\\ads\\4\u00BA semestre\\ppfa\\senac.ads.ppfa.finantonio\\senac.ads.ppfa.finantonio.winforms\\frmcontalista.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8D969126-1F01-4E90-A516-6B056CE029EA}|Senac.ADS.PPFA.FinAntonio.WinForms\\Senac.ADS.PPFA.FinAntonio.WinForms.csproj|solutionrelative:senac.ads.ppfa.finantonio.winforms\\frmcontalista.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -50,136 +30,71 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "FrmPessoa.cs [Design]",
-              "DocumentMoniker": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4\u00BA Semestre\\PPFA\\Senac.ADS.PPFA.FinAntonio\\Senac.ADS.PPFA.FinAntonio.WinForms\\FrmPessoa.cs",
-              "RelativeDocumentMoniker": "Senac.ADS.PPFA.FinAntonio.WinForms\\FrmPessoa.cs",
-              "ToolTip": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4\u00BA Semestre\\PPFA\\Senac.ADS.PPFA.FinAntonio\\Senac.ADS.PPFA.FinAntonio.WinForms\\FrmPessoa.cs [Design]",
-              "RelativeToolTip": "Senac.ADS.PPFA.FinAntonio.WinForms\\FrmPessoa.cs [Design]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-06T21:57:12.499Z",
-              "EditorCaption": " [Design]"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "IbgeService.cs",
-              "DocumentMoniker": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4\u00BA Semestre\\PPFA\\Senac.ADS.PPFA.FinAntonio\\Senac.ADS.PPFA.FinAntonio.WinForms\\Services\\IbgeService.cs",
-              "RelativeDocumentMoniker": "Senac.ADS.PPFA.FinAntonio.WinForms\\Services\\IbgeService.cs",
-              "ToolTip": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4\u00BA Semestre\\PPFA\\Senac.ADS.PPFA.FinAntonio\\Senac.ADS.PPFA.FinAntonio.WinForms\\Services\\IbgeService.cs",
-              "RelativeToolTip": "Senac.ADS.PPFA.FinAntonio.WinForms\\Services\\IbgeService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-06T21:29:23.12Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4\u00BA Semestre\\PPFA\\Senac.ADS.PPFA.FinAntonio\\Senac.ADS.PPFA.FinAntonio.WinForms\\Program.cs",
-              "RelativeDocumentMoniker": "Senac.ADS.PPFA.FinAntonio.WinForms\\Program.cs",
-              "ToolTip": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4\u00BA Semestre\\PPFA\\Senac.ADS.PPFA.FinAntonio\\Senac.ADS.PPFA.FinAntonio.WinForms\\Program.cs",
-              "RelativeToolTip": "Senac.ADS.PPFA.FinAntonio.WinForms\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAA0AAAAAAAAAA==",
+              "Title": "FrmConta.cs",
+              "DocumentMoniker": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4\u00BA Semestre\\PPFA\\Senac.ADS.PPFA.FinAntonio\\Senac.ADS.PPFA.FinAntonio.WinForms\\FrmConta.cs",
+              "RelativeDocumentMoniker": "Senac.ADS.PPFA.FinAntonio.WinForms\\FrmConta.cs",
+              "ToolTip": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4\u00BA Semestre\\PPFA\\Senac.ADS.PPFA.FinAntonio\\Senac.ADS.PPFA.FinAntonio.WinForms\\FrmConta.cs",
+              "RelativeToolTip": "Senac.ADS.PPFA.FinAntonio.WinForms\\FrmConta.cs",
+              "ViewState": "AgIAABQBAAAAAAAAAAAAAEsBAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-06T21:13:10.737Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "PessoaRepository.cs",
-              "DocumentMoniker": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4\u00BA Semestre\\PPFA\\Senac.ADS.PPFA.FinAntonio\\Senac.ADS.PPFA.FinAntonio.Infrastructure\\Repositories\\PessoaRepository.cs",
-              "RelativeDocumentMoniker": "Senac.ADS.PPFA.FinAntonio.Infrastructure\\Repositories\\PessoaRepository.cs",
-              "ToolTip": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4\u00BA Semestre\\PPFA\\Senac.ADS.PPFA.FinAntonio\\Senac.ADS.PPFA.FinAntonio.Infrastructure\\Repositories\\PessoaRepository.cs",
-              "RelativeToolTip": "Senac.ADS.PPFA.FinAntonio.Infrastructure\\Repositories\\PessoaRepository.cs",
-              "ViewState": "AgIAAAoAAAAAAAAAAAAuwCgAAAAoAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-06T21:10:22.211Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "FrmPessoa.cs",
-              "DocumentMoniker": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4\u00BA Semestre\\PPFA\\Senac.ADS.PPFA.FinAntonio\\Senac.ADS.PPFA.FinAntonio.WinForms\\FrmPessoa.cs",
-              "RelativeDocumentMoniker": "Senac.ADS.PPFA.FinAntonio.WinForms\\FrmPessoa.cs",
-              "ToolTip": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4\u00BA Semestre\\PPFA\\Senac.ADS.PPFA.FinAntonio\\Senac.ADS.PPFA.FinAntonio.WinForms\\FrmPessoa.cs",
-              "RelativeToolTip": "Senac.ADS.PPFA.FinAntonio.WinForms\\FrmPessoa.cs",
-              "ViewState": "AgIAANoAAAAAAAAAAAAswPsAAAA+AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-06T21:04:53.837Z",
+              "WhenOpened": "2026-12-06T22:40:52.611Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "FrmPessoa.Designer.cs",
-              "DocumentMoniker": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4\u00BA Semestre\\PPFA\\Senac.ADS.PPFA.FinAntonio\\Senac.ADS.PPFA.FinAntonio.WinForms\\FrmPessoa.Designer.cs",
-              "RelativeDocumentMoniker": "Senac.ADS.PPFA.FinAntonio.WinForms\\FrmPessoa.Designer.cs",
-              "ToolTip": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4\u00BA Semestre\\PPFA\\Senac.ADS.PPFA.FinAntonio\\Senac.ADS.PPFA.FinAntonio.WinForms\\FrmPessoa.Designer.cs",
-              "RelativeToolTip": "Senac.ADS.PPFA.FinAntonio.WinForms\\FrmPessoa.Designer.cs",
-              "ViewState": "AgIAALIBAAAAAAAAAAAhwOABAAAhAAAAAAAAAA==",
+              "Title": "FrmContaLista.cs",
+              "DocumentMoniker": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4\u00BA Semestre\\PPFA\\Senac.ADS.PPFA.FinAntonio\\Senac.ADS.PPFA.FinAntonio.WinForms\\FrmContaLista.cs",
+              "RelativeDocumentMoniker": "Senac.ADS.PPFA.FinAntonio.WinForms\\FrmContaLista.cs",
+              "ToolTip": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4\u00BA Semestre\\PPFA\\Senac.ADS.PPFA.FinAntonio\\Senac.ADS.PPFA.FinAntonio.WinForms\\FrmContaLista.cs",
+              "RelativeToolTip": "Senac.ADS.PPFA.FinAntonio.WinForms\\FrmContaLista.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-06T21:04:38.766Z",
+              "WhenOpened": "2026-12-06T22:34:59.317Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "IbgeEstado.cs",
-              "DocumentMoniker": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4\u00BA Semestre\\PPFA\\Senac.ADS.PPFA.FinAntonio\\Senac.ADS.PPFA.FinAntonio.WinForms\\DTOs\\IbgeEstado.cs",
-              "RelativeDocumentMoniker": "Senac.ADS.PPFA.FinAntonio.WinForms\\DTOs\\IbgeEstado.cs",
-              "ToolTip": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4\u00BA Semestre\\PPFA\\Senac.ADS.PPFA.FinAntonio\\Senac.ADS.PPFA.FinAntonio.WinForms\\DTOs\\IbgeEstado.cs",
-              "RelativeToolTip": "Senac.ADS.PPFA.FinAntonio.WinForms\\DTOs\\IbgeEstado.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4\u00BA Semestre\\PPFA\\Senac.ADS.PPFA.FinAntonio\\Senac.ADS.PPFA.FinAntonio.WinForms\\Program.cs",
+              "RelativeDocumentMoniker": "Senac.ADS.PPFA.FinAntonio.WinForms\\Program.cs",
+              "ToolTip": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4\u00BA Semestre\\PPFA\\Senac.ADS.PPFA.FinAntonio\\Senac.ADS.PPFA.FinAntonio.WinForms\\Program.cs",
+              "RelativeToolTip": "Senac.ADS.PPFA.FinAntonio.WinForms\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAABIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-06T21:45:56.686Z",
+              "WhenOpened": "2026-12-06T22:34:38.195Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "IbgeMunicipio.cs",
-              "DocumentMoniker": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4\u00BA Semestre\\PPFA\\Senac.ADS.PPFA.FinAntonio\\Senac.ADS.PPFA.FinAntonio.WinForms\\DTOs\\IbgeMunicipio.cs",
-              "RelativeDocumentMoniker": "Senac.ADS.PPFA.FinAntonio.WinForms\\DTOs\\IbgeMunicipio.cs",
-              "ToolTip": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4\u00BA Semestre\\PPFA\\Senac.ADS.PPFA.FinAntonio\\Senac.ADS.PPFA.FinAntonio.WinForms\\DTOs\\IbgeMunicipio.cs",
-              "RelativeToolTip": "Senac.ADS.PPFA.FinAntonio.WinForms\\DTOs\\IbgeMunicipio.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "DocumentIndex": 4,
+              "Title": "FrmContaLista.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4\u00BA Semestre\\PPFA\\Senac.ADS.PPFA.FinAntonio\\Senac.ADS.PPFA.FinAntonio.WinForms\\FrmContaLista.Designer.cs",
+              "RelativeDocumentMoniker": "Senac.ADS.PPFA.FinAntonio.WinForms\\FrmContaLista.Designer.cs",
+              "ToolTip": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4\u00BA Semestre\\PPFA\\Senac.ADS.PPFA.FinAntonio\\Senac.ADS.PPFA.FinAntonio.WinForms\\FrmContaLista.Designer.cs",
+              "RelativeToolTip": "Senac.ADS.PPFA.FinAntonio.WinForms\\FrmContaLista.Designer.cs",
+              "ViewState": "AgIAAGEBAAAAAAAAAAAAAK4BAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-06T21:46:07.716Z",
+              "WhenOpened": "2026-12-06T22:30:02.965Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "Senac.ADS.PPFA.FinAntonio.WinForms",
-              "DocumentMoniker": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4\u00BA Semestre\\PPFA\\Senac.ADS.PPFA.FinAntonio\\Senac.ADS.PPFA.FinAntonio.WinForms\\Senac.ADS.PPFA.FinAntonio.WinForms.csproj",
-              "RelativeDocumentMoniker": "Senac.ADS.PPFA.FinAntonio.WinForms\\Senac.ADS.PPFA.FinAntonio.WinForms.csproj",
-              "ToolTip": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4\u00BA Semestre\\PPFA\\Senac.ADS.PPFA.FinAntonio\\Senac.ADS.PPFA.FinAntonio.WinForms\\Senac.ADS.PPFA.FinAntonio.WinForms.csproj",
-              "RelativeToolTip": "Senac.ADS.PPFA.FinAntonio.WinForms\\Senac.ADS.PPFA.FinAntonio.WinForms.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-12-06T21:28:33.119Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "IPessoaRepository.cs",
-              "DocumentMoniker": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4\u00BA Semestre\\PPFA\\Senac.ADS.PPFA.FinAntonio\\Senac.ADS.PPFA.FinAntonio.Infrastructure\\Repositories\\Interfaces\\IPessoaRepository.cs",
-              "RelativeDocumentMoniker": "Senac.ADS.PPFA.FinAntonio.Infrastructure\\Repositories\\Interfaces\\IPessoaRepository.cs",
-              "ToolTip": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4\u00BA Semestre\\PPFA\\Senac.ADS.PPFA.FinAntonio\\Senac.ADS.PPFA.FinAntonio.Infrastructure\\Repositories\\Interfaces\\IPessoaRepository.cs",
-              "RelativeToolTip": "Senac.ADS.PPFA.FinAntonio.Infrastructure\\Repositories\\Interfaces\\IPessoaRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "DocumentIndex": 3,
+              "Title": "FrmContaLista.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4\u00BA Semestre\\PPFA\\Senac.ADS.PPFA.FinAntonio\\Senac.ADS.PPFA.FinAntonio.WinForms\\FrmContaLista.cs",
+              "RelativeDocumentMoniker": "Senac.ADS.PPFA.FinAntonio.WinForms\\FrmContaLista.cs",
+              "ToolTip": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4\u00BA Semestre\\PPFA\\Senac.ADS.PPFA.FinAntonio\\Senac.ADS.PPFA.FinAntonio.WinForms\\FrmContaLista.cs [Design]",
+              "RelativeToolTip": "Senac.ADS.PPFA.FinAntonio.WinForms\\FrmContaLista.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-06T21:10:12.493Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-06T22:30:45.956Z",
+              "EditorCaption": " [Design]"
             }
           ]
         }
