@@ -1,9 +1,5 @@
-
-using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.DependencyInjection;
-using Senac.ADS.PPFA.FinAntonio.Infrastructure.Data;
 using Senac.ADS.PPFA.FinAntonio.Infrastructure.DependencyInjection;
-using Senac.ADS.PPFA.FinAntonio.Models;
 
 namespace Senac.ADS.PPFA.FinAntonio.WinForms
 {
@@ -16,46 +12,21 @@ namespace Senac.ADS.PPFA.FinAntonio.WinForms
 
             var services = new ServiceCollection();
 
+            // Registra os serviços da camada Infrastructure
             services.AddInfrastructure();
+
+            // Registra o formulário
+            services.AddTransient<FrmPessoaLista>();
 
             using var serviceProvider = services.BuildServiceProvider();
 
-            try
-            {
-                var factory = serviceProvider
-                    .GetRequiredService<IDbContextFactory<FinAntonioDbContext>>();
+            // Cria um escopo para os serviços do formulário
+            using var scope = serviceProvider.CreateScope();
 
-                using var context = factory.CreateDbContext();
+            // Resolve o formulário e suas dependências automaticamente
+            var form = scope.ServiceProvider.GetRequiredService<FrmPessoaLista>();
 
-                bool conectado = context.Database.CanConnect();
-
-                if (conectado)
-                {
-                    MessageBox.Show(
-                        "Conexão com o banco FinAntonio estabelecida com sucesso!",
-                        "Conexão",
-                        MessageBoxButtons.OK,
-                        MessageBoxIcon.Information);
-                }
-                else
-                {
-                    MessageBox.Show(
-                        "Não foi possível conectar ao banco FinAntonio.",
-                        "Falha na conexão",
-                        MessageBoxButtons.OK,
-                        MessageBoxIcon.Warning);
-                }
-            }
-            catch (Exception ex)
-            {
-                MessageBox.Show(
-                    $"Erro ao conectar ao banco de dados:\n\n{ex.Message}",
-                    "Erro",
-                    MessageBoxButtons.OK,
-                    MessageBoxIcon.Error);
-            }
-
-            Application.Run(new FrmPessoaLista());
+            Application.Run(form);
         }
     }
 }

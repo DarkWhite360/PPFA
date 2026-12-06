@@ -28,9 +28,9 @@
         /// </summary>
         private void InitializeComponent()
         {
-            DataGridViewCellStyle dataGridViewCellStyle1 = new DataGridViewCellStyle();
-            DataGridViewCellStyle dataGridViewCellStyle2 = new DataGridViewCellStyle();
-            DataGridViewCellStyle dataGridViewCellStyle3 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle4 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle5 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle6 = new DataGridViewCellStyle();
             backgroundWorker1 = new System.ComponentModel.BackgroundWorker();
             materialCard1 = new ReaLTaiizor.Controls.MaterialCard();
             btnFiltrar = new ReaLTaiizor.Controls.MaterialButton();
@@ -39,7 +39,7 @@
             txtCpf = new ReaLTaiizor.Controls.MaterialMaskedTextBox();
             txtNome = new ReaLTaiizor.Controls.MaterialTextBoxEdit();
             txtCodigo = new ReaLTaiizor.Controls.MaterialTextBoxEdit();
-            poisonDataGridView1 = new ReaLTaiizor.Controls.PoisonDataGridView();
+            dtgListaPessoas = new ReaLTaiizor.Controls.PoisonDataGridView();
             colCodigo = new DataGridViewTextBoxColumn();
             colNome = new DataGridViewTextBoxColumn();
             colCpf = new DataGridViewTextBoxColumn();
@@ -47,7 +47,7 @@
             colCidade = new DataGridViewTextBoxColumn();
             colUF = new DataGridViewTextBoxColumn();
             materialCard1.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)poisonDataGridView1).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)dtgListaPessoas).BeginInit();
             SuspendLayout();
             // 
             // materialCard1
@@ -88,6 +88,7 @@
             btnFiltrar.Type = ReaLTaiizor.Controls.MaterialButton.MaterialButtonType.Contained;
             btnFiltrar.UseAccentColor = false;
             btnFiltrar.UseVisualStyleBackColor = true;
+            btnFiltrar.Click += btnFiltrar_Click;
             // 
             // cboStatus
             // 
@@ -256,54 +257,54 @@
             txtCodigo.Size = new Size(79, 48);
             txtCodigo.TabIndex = 3;
             txtCodigo.TabStop = false;
-            txtCodigo.Text = "0";
+            txtCodigo.Text = "";
             txtCodigo.TextAlign = HorizontalAlignment.Left;
             txtCodigo.TrailingIcon = null;
             txtCodigo.UseSystemPasswordChar = false;
             // 
-            // poisonDataGridView1
+            // dtgListaPessoas
             // 
-            poisonDataGridView1.AllowUserToResizeRows = false;
-            poisonDataGridView1.BackgroundColor = Color.FromArgb(255, 255, 255);
-            poisonDataGridView1.BorderStyle = BorderStyle.None;
-            poisonDataGridView1.CellBorderStyle = DataGridViewCellBorderStyle.None;
-            poisonDataGridView1.ColumnHeadersBorderStyle = DataGridViewHeaderBorderStyle.None;
-            dataGridViewCellStyle1.Alignment = DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle1.BackColor = Color.FromArgb(0, 174, 219);
-            dataGridViewCellStyle1.Font = new Font("Segoe UI", 11F, FontStyle.Regular, GraphicsUnit.Pixel);
-            dataGridViewCellStyle1.ForeColor = Color.FromArgb(255, 255, 255);
-            dataGridViewCellStyle1.SelectionBackColor = Color.FromArgb(0, 198, 247);
-            dataGridViewCellStyle1.SelectionForeColor = Color.FromArgb(17, 17, 17);
-            dataGridViewCellStyle1.WrapMode = DataGridViewTriState.True;
-            poisonDataGridView1.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle1;
-            poisonDataGridView1.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            poisonDataGridView1.Columns.AddRange(new DataGridViewColumn[] { colCodigo, colNome, colCpf, colRg, colCidade, colUF });
-            dataGridViewCellStyle2.Alignment = DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle2.BackColor = Color.FromArgb(255, 255, 255);
-            dataGridViewCellStyle2.Font = new Font("Segoe UI", 11F, FontStyle.Regular, GraphicsUnit.Pixel);
-            dataGridViewCellStyle2.ForeColor = Color.FromArgb(136, 136, 136);
-            dataGridViewCellStyle2.SelectionBackColor = Color.FromArgb(0, 198, 247);
-            dataGridViewCellStyle2.SelectionForeColor = Color.FromArgb(17, 17, 17);
-            dataGridViewCellStyle2.WrapMode = DataGridViewTriState.False;
-            poisonDataGridView1.DefaultCellStyle = dataGridViewCellStyle2;
-            poisonDataGridView1.EnableHeadersVisualStyles = false;
-            poisonDataGridView1.Font = new Font("Segoe UI", 11F, FontStyle.Regular, GraphicsUnit.Pixel);
-            poisonDataGridView1.GridColor = Color.FromArgb(255, 255, 255);
-            poisonDataGridView1.Location = new Point(12, 252);
-            poisonDataGridView1.Name = "poisonDataGridView1";
-            poisonDataGridView1.RowHeadersBorderStyle = DataGridViewHeaderBorderStyle.None;
-            dataGridViewCellStyle3.Alignment = DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle3.BackColor = Color.FromArgb(0, 174, 219);
-            dataGridViewCellStyle3.Font = new Font("Segoe UI", 11F, FontStyle.Regular, GraphicsUnit.Pixel);
-            dataGridViewCellStyle3.ForeColor = Color.FromArgb(255, 255, 255);
-            dataGridViewCellStyle3.SelectionBackColor = Color.FromArgb(0, 198, 247);
-            dataGridViewCellStyle3.SelectionForeColor = Color.FromArgb(17, 17, 17);
-            dataGridViewCellStyle3.WrapMode = DataGridViewTriState.True;
-            poisonDataGridView1.RowHeadersDefaultCellStyle = dataGridViewCellStyle3;
-            poisonDataGridView1.RowHeadersWidthSizeMode = DataGridViewRowHeadersWidthSizeMode.DisableResizing;
-            poisonDataGridView1.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
-            poisonDataGridView1.Size = new Size(683, 150);
-            poisonDataGridView1.TabIndex = 1;
+            dtgListaPessoas.AllowUserToResizeRows = false;
+            dtgListaPessoas.BackgroundColor = Color.FromArgb(255, 255, 255);
+            dtgListaPessoas.BorderStyle = BorderStyle.None;
+            dtgListaPessoas.CellBorderStyle = DataGridViewCellBorderStyle.None;
+            dtgListaPessoas.ColumnHeadersBorderStyle = DataGridViewHeaderBorderStyle.None;
+            dataGridViewCellStyle4.Alignment = DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle4.BackColor = Color.FromArgb(0, 174, 219);
+            dataGridViewCellStyle4.Font = new Font("Segoe UI", 11F, FontStyle.Regular, GraphicsUnit.Pixel);
+            dataGridViewCellStyle4.ForeColor = Color.FromArgb(255, 255, 255);
+            dataGridViewCellStyle4.SelectionBackColor = Color.FromArgb(0, 198, 247);
+            dataGridViewCellStyle4.SelectionForeColor = Color.FromArgb(17, 17, 17);
+            dataGridViewCellStyle4.WrapMode = DataGridViewTriState.True;
+            dtgListaPessoas.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle4;
+            dtgListaPessoas.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            dtgListaPessoas.Columns.AddRange(new DataGridViewColumn[] { colCodigo, colNome, colCpf, colRg, colCidade, colUF });
+            dataGridViewCellStyle5.Alignment = DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle5.BackColor = Color.FromArgb(255, 255, 255);
+            dataGridViewCellStyle5.Font = new Font("Segoe UI", 11F, FontStyle.Regular, GraphicsUnit.Pixel);
+            dataGridViewCellStyle5.ForeColor = Color.FromArgb(136, 136, 136);
+            dataGridViewCellStyle5.SelectionBackColor = Color.FromArgb(0, 198, 247);
+            dataGridViewCellStyle5.SelectionForeColor = Color.FromArgb(17, 17, 17);
+            dataGridViewCellStyle5.WrapMode = DataGridViewTriState.False;
+            dtgListaPessoas.DefaultCellStyle = dataGridViewCellStyle5;
+            dtgListaPessoas.EnableHeadersVisualStyles = false;
+            dtgListaPessoas.Font = new Font("Segoe UI", 11F, FontStyle.Regular, GraphicsUnit.Pixel);
+            dtgListaPessoas.GridColor = Color.FromArgb(255, 255, 255);
+            dtgListaPessoas.Location = new Point(12, 252);
+            dtgListaPessoas.Name = "dtgListaPessoas";
+            dtgListaPessoas.RowHeadersBorderStyle = DataGridViewHeaderBorderStyle.None;
+            dataGridViewCellStyle6.Alignment = DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle6.BackColor = Color.FromArgb(0, 174, 219);
+            dataGridViewCellStyle6.Font = new Font("Segoe UI", 11F, FontStyle.Regular, GraphicsUnit.Pixel);
+            dataGridViewCellStyle6.ForeColor = Color.FromArgb(255, 255, 255);
+            dataGridViewCellStyle6.SelectionBackColor = Color.FromArgb(0, 198, 247);
+            dataGridViewCellStyle6.SelectionForeColor = Color.FromArgb(17, 17, 17);
+            dataGridViewCellStyle6.WrapMode = DataGridViewTriState.True;
+            dtgListaPessoas.RowHeadersDefaultCellStyle = dataGridViewCellStyle6;
+            dtgListaPessoas.RowHeadersWidthSizeMode = DataGridViewRowHeadersWidthSizeMode.DisableResizing;
+            dtgListaPessoas.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
+            dtgListaPessoas.Size = new Size(683, 150);
+            dtgListaPessoas.TabIndex = 1;
             // 
             // colCodigo
             // 
@@ -340,13 +341,13 @@
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(701, 450);
-            Controls.Add(poisonDataGridView1);
+            Controls.Add(dtgListaPessoas);
             Controls.Add(materialCard1);
             Name = "FrmPessoaLista";
             Text = "FrmPessoaLista";
             materialCard1.ResumeLayout(false);
             materialCard1.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)poisonDataGridView1).EndInit();
+            ((System.ComponentModel.ISupportInitialize)dtgListaPessoas).EndInit();
             ResumeLayout(false);
         }
 
@@ -359,7 +360,7 @@
         private ReaLTaiizor.Controls.MaterialMaskedTextBox txtRg;
         private ReaLTaiizor.Controls.MaterialComboBox cboStatus;
         private ReaLTaiizor.Controls.MaterialButton btnFiltrar;
-        private ReaLTaiizor.Controls.PoisonDataGridView poisonDataGridView1;
+        private ReaLTaiizor.Controls.PoisonDataGridView dtgListaPessoas;
         private DataGridViewTextBoxColumn colCodigo;
         private DataGridViewTextBoxColumn colNome;
         private DataGridViewTextBoxColumn colCpf;

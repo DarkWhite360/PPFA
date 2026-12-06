@@ -1,4 +1,4 @@
-﻿
+﻿using Microsoft.EntityFrameworkCore.Storage.ValueConversion;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore.Metadata.Builders;
 using Senac.ADS.PPFA.FinAntonio.Models;
@@ -33,6 +33,11 @@ namespace Senac.ADS.PPFA.FinAntonio.Infrastructure.Configurations
                 .IsRequired(false);
 
             builder.Property(p => p.DataNascimento)
+                .HasConversion(
+                    v => v.ToDateTime(TimeOnly.MinValue),
+                     v => DateOnly.FromDateTime(v)
+                )
+                .HasColumnType("date")
                 .IsRequired();
 
             builder.Property(p => p.Uf)
