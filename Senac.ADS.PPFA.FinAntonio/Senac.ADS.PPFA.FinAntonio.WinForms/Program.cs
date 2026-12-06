@@ -1,5 +1,6 @@
 using Microsoft.Extensions.DependencyInjection;
 using Senac.ADS.PPFA.FinAntonio.Infrastructure.DependencyInjection;
+using Senac.ADS.PPFA.FinAntonio.WinForms.Services;
 
 namespace Senac.ADS.PPFA.FinAntonio.WinForms
 {
@@ -16,7 +17,10 @@ namespace Senac.ADS.PPFA.FinAntonio.WinForms
             services.AddInfrastructure();
 
             // Registra o formulário
+            services.AddTransient<FrmPessoa>();
             services.AddTransient<FrmPessoaLista>();
+
+            services.AddTransient<IbgeService>();
 
             using var serviceProvider = services.BuildServiceProvider();
 
@@ -24,7 +28,7 @@ namespace Senac.ADS.PPFA.FinAntonio.WinForms
             using var scope = serviceProvider.CreateScope();
 
             // Resolve o formulário e suas dependências automaticamente
-            var form = scope.ServiceProvider.GetRequiredService<FrmPessoaLista>();
+            var form = scope.ServiceProvider.GetRequiredService<FrmPessoa>();
 
             Application.Run(form);
         }

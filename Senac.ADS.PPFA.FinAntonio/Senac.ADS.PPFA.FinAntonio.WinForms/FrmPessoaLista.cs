@@ -58,7 +58,6 @@ namespace Senac.ADS.PPFA.FinAntonio.WinForms
             }
         }
 
-        // Atualiza a fonte de dados do DataGridView
         private void ExibirPessoas(IEnumerable<Pessoa> pessoas)
         {
             var lista = pessoas.ToList();
