@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Senac.ADS.PPFA.FinAntonio.WinForms")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+db68a1a09781ccce99d09bbf30c48e3eb2b128e8")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5a1955ec6b999c3acb2c43052ac7a3280629911e")]
 [assembly: System.Reflection.AssemblyProductAttribute("Senac.ADS.PPFA.FinAntonio.WinForms")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Senac.ADS.PPFA.FinAntonio.WinForms")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

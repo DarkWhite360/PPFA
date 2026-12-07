@@ -3,6 +3,10 @@
   "WorkspaceRootPath": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4\u00BA Semestre\\PPFA\\Senac.ADS.PPFA.SenacEduca\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{E644C2D4-28F0-655D-137C-BB58E6DE3691}|Senac.ADS.PPFA.SenacEduca.WinForms\\Senac.ADS.PPFA.SenacEduca.WinForms.csproj|c:\\users\\anton\\onedrive\\documentos\\ads\\4\u00BA semestre\\ppfa\\senac.ads.ppfa.senaceduca\\senac.ads.ppfa.senaceduca.winforms\\frmaluno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E644C2D4-28F0-655D-137C-BB58E6DE3691}|Senac.ADS.PPFA.SenacEduca.WinForms\\Senac.ADS.PPFA.SenacEduca.WinForms.csproj|solutionrelative:senac.ads.ppfa.senaceduca.winforms\\frmaluno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{E644C2D4-28F0-655D-137C-BB58E6DE3691}|Senac.ADS.PPFA.SenacEduca.WinForms\\Senac.ADS.PPFA.SenacEduca.WinForms.csproj|c:\\users\\anton\\onedrive\\documentos\\ads\\4\u00BA semestre\\ppfa\\senac.ads.ppfa.senaceduca\\senac.ads.ppfa.senaceduca.winforms\\frmalunolocalizar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{E644C2D4-28F0-655D-137C-BB58E6DE3691}|Senac.ADS.PPFA.SenacEduca.WinForms\\Senac.ADS.PPFA.SenacEduca.WinForms.csproj|solutionrelative:senac.ads.ppfa.senaceduca.winforms\\frmalunolocalizar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -71,10 +75,6 @@
       "RelativeMoniker": "D:0:0:{E644C2D4-28F0-655D-137C-BB58E6DE3691}|Senac.ADS.PPFA.SenacEduca.WinForms\\Senac.ADS.PPFA.SenacEduca.WinForms.csproj|solutionrelative:senac.ads.ppfa.senaceduca.winforms\\frmalunolocalizar.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E644C2D4-28F0-655D-137C-BB58E6DE3691}|Senac.ADS.PPFA.SenacEduca.WinForms\\Senac.ADS.PPFA.SenacEduca.WinForms.csproj|c:\\users\\anton\\onedrive\\documentos\\ads\\4\u00BA semestre\\ppfa\\senac.ads.ppfa.senaceduca\\senac.ads.ppfa.senaceduca.winforms\\frmaluno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E644C2D4-28F0-655D-137C-BB58E6DE3691}|Senac.ADS.PPFA.SenacEduca.WinForms\\Senac.ADS.PPFA.SenacEduca.WinForms.csproj|solutionrelative:senac.ads.ppfa.senaceduca.winforms\\frmaluno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\Microsoft Visual Studio\\18\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     }
   ],
@@ -90,18 +90,6 @@
             {
               "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "SenacEducaContextFactory.cs",
-              "DocumentMoniker": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4\u00BA Semestre\\PPFA\\Senac.ADS.PPFA.SenacEduca\\Senac.ADS.PPFA.SenacEduca.Repositories\\SenacEducaContextFactory.cs",
-              "RelativeDocumentMoniker": "Senac.ADS.PPFA.SenacEduca.Repositories\\SenacEducaContextFactory.cs",
-              "ToolTip": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4\u00BA Semestre\\PPFA\\Senac.ADS.PPFA.SenacEduca\\Senac.ADS.PPFA.SenacEduca.Repositories\\SenacEducaContextFactory.cs",
-              "RelativeToolTip": "Senac.ADS.PPFA.SenacEduca.Repositories\\SenacEducaContextFactory.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-05T16:07:57.312Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
               "Title": "SenacEducaContext.cs",
               "DocumentMoniker": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4\u00BA Semestre\\PPFA\\Senac.ADS.PPFA.SenacEduca\\Senac.ADS.PPFA.SenacEduca.Repositories\\SenacEducaContext.cs",
               "RelativeDocumentMoniker": "Senac.ADS.PPFA.SenacEduca.Repositories\\SenacEducaContext.cs",
@@ -113,7 +101,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 5,
               "Title": "AlunoViewModel.cs",
               "DocumentMoniker": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4\u00BA Semestre\\PPFA\\Senac.ADS.PPFA.SenacEduca\\Senac.ADS.PPFA.SenacEduca.ViewModel\\AlunoViewModel.cs",
               "RelativeDocumentMoniker": "Senac.ADS.PPFA.SenacEduca.ViewModel\\AlunoViewModel.cs",
@@ -125,7 +113,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "FrmAlunoLocalizar.cs [Design]",
               "DocumentMoniker": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4\u00BA Semestre\\PPFA\\Senac.ADS.PPFA.SenacEduca\\Senac.ADS.PPFA.SenacEduca.WinForms\\FrmAlunoLocalizar.cs",
               "RelativeDocumentMoniker": "Senac.ADS.PPFA.SenacEduca.WinForms\\FrmAlunoLocalizar.cs",
@@ -137,7 +125,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "FrmAlunoLocalizar.cs",
               "DocumentMoniker": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4\u00BA Semestre\\PPFA\\Senac.ADS.PPFA.SenacEduca\\Senac.ADS.PPFA.SenacEduca.WinForms\\FrmAlunoLocalizar.cs",
               "RelativeDocumentMoniker": "Senac.ADS.PPFA.SenacEduca.WinForms\\FrmAlunoLocalizar.cs",
@@ -150,7 +138,32 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 0,
+              "Title": "FrmAluno.cs",
+              "DocumentMoniker": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4\u00BA Semestre\\PPFA\\Senac.ADS.PPFA.SenacEduca\\Senac.ADS.PPFA.SenacEduca.WinForms\\FrmAluno.cs",
+              "RelativeDocumentMoniker": "Senac.ADS.PPFA.SenacEduca.WinForms\\FrmAluno.cs",
+              "ToolTip": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4\u00BA Semestre\\PPFA\\Senac.ADS.PPFA.SenacEduca\\Senac.ADS.PPFA.SenacEduca.WinForms\\FrmAluno.cs",
+              "RelativeToolTip": "Senac.ADS.PPFA.SenacEduca.WinForms\\FrmAluno.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T16:14:02.134Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SenacEducaContextFactory.cs",
+              "DocumentMoniker": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4\u00BA Semestre\\PPFA\\Senac.ADS.PPFA.SenacEduca\\Senac.ADS.PPFA.SenacEduca.Repositories\\SenacEducaContextFactory.cs",
+              "RelativeDocumentMoniker": "Senac.ADS.PPFA.SenacEduca.Repositories\\SenacEducaContextFactory.cs",
+              "ToolTip": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4\u00BA Semestre\\PPFA\\Senac.ADS.PPFA.SenacEduca\\Senac.ADS.PPFA.SenacEduca.Repositories\\SenacEducaContextFactory.cs",
+              "RelativeToolTip": "Senac.ADS.PPFA.SenacEduca.Repositories\\SenacEducaContextFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T16:07:57.312Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
               "Title": "FrmTurma.Designer.cs",
               "DocumentMoniker": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4\u00BA Semestre\\PPFA\\Senac.ADS.PPFA.SenacEduca\\Senac.ADS.PPFA.SenacEduca.WinForms\\FrmTurma.Designer.cs",
               "RelativeDocumentMoniker": "Senac.ADS.PPFA.SenacEduca.WinForms\\FrmTurma.Designer.cs",
@@ -162,7 +175,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 7,
               "Title": "FrmTurma.cs",
               "DocumentMoniker": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4\u00BA Semestre\\PPFA\\Senac.ADS.PPFA.SenacEduca\\Senac.ADS.PPFA.SenacEduca.WinForms\\FrmTurma.cs",
               "RelativeDocumentMoniker": "Senac.ADS.PPFA.SenacEduca.WinForms\\FrmTurma.cs",
@@ -174,7 +187,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 10,
               "Title": "FrmTurmaLocalizar.cs",
               "DocumentMoniker": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4\u00BA Semestre\\PPFA\\Senac.ADS.PPFA.SenacEduca\\Senac.ADS.PPFA.SenacEduca.WinForms\\FrmTurmaLocalizar.cs",
               "RelativeDocumentMoniker": "Senac.ADS.PPFA.SenacEduca.WinForms\\FrmTurmaLocalizar.cs",
@@ -187,7 +200,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 9,
               "Title": "FrmTurmaLocalizar.Designer.cs",
               "DocumentMoniker": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4\u00BA Semestre\\PPFA\\Senac.ADS.PPFA.SenacEduca\\Senac.ADS.PPFA.SenacEduca.WinForms\\FrmTurmaLocalizar.Designer.cs",
               "RelativeDocumentMoniker": "Senac.ADS.PPFA.SenacEduca.WinForms\\FrmTurmaLocalizar.Designer.cs",
@@ -199,7 +212,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 8,
               "Title": "TurmaViewModel.cs",
               "DocumentMoniker": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4\u00BA Semestre\\PPFA\\Senac.ADS.PPFA.SenacEduca\\Senac.ADS.PPFA.SenacEduca.ViewModel\\TurmaViewModel.cs",
               "RelativeDocumentMoniker": "Senac.ADS.PPFA.SenacEduca.ViewModel\\TurmaViewModel.cs",
@@ -211,7 +224,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 11,
               "Title": "FrmTurmaLocalizar.cs [Design]",
               "DocumentMoniker": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4\u00BA Semestre\\PPFA\\Senac.ADS.PPFA.SenacEduca\\Senac.ADS.PPFA.SenacEduca.WinForms\\FrmTurmaLocalizar.cs",
               "RelativeDocumentMoniker": "Senac.ADS.PPFA.SenacEduca.WinForms\\FrmTurmaLocalizar.cs",
@@ -222,7 +235,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 12,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4\u00BA Semestre\\PPFA\\Senac.ADS.PPFA.SenacEduca\\Senac.ADS.PPFA.SenacEduca.WinForms\\Program.cs",
               "RelativeDocumentMoniker": "Senac.ADS.PPFA.SenacEduca.WinForms\\Program.cs",
@@ -234,7 +247,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 13,
               "Title": "Grade.cs",
               "DocumentMoniker": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4\u00BA Semestre\\PPFA\\Senac.ADS.PPFA.SenacEduca\\Senac.ADS.PPFA.SenacEduca.Model\\Grade.cs",
               "RelativeDocumentMoniker": "Senac.ADS.PPFA.SenacEduca.Model\\Grade.cs",
@@ -246,7 +259,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 14,
               "Title": "BaseModel.cs",
               "DocumentMoniker": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4\u00BA Semestre\\PPFA\\Senac.ADS.PPFA.SenacEduca\\Senac.ADS.PPFA.SenacEduca.Model\\BaseModel.cs",
               "RelativeDocumentMoniker": "Senac.ADS.PPFA.SenacEduca.Model\\BaseModel.cs",
@@ -258,7 +271,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 15,
               "Title": "Aluno.cs",
               "DocumentMoniker": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4\u00BA Semestre\\PPFA\\Senac.ADS.PPFA.SenacEduca\\Senac.ADS.PPFA.SenacEduca.Model\\Aluno.cs",
               "RelativeDocumentMoniker": "Senac.ADS.PPFA.SenacEduca.Model\\Aluno.cs",
@@ -270,7 +283,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 16,
               "Title": "Turma.cs",
               "DocumentMoniker": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4\u00BA Semestre\\PPFA\\Senac.ADS.PPFA.SenacEduca\\Senac.ADS.PPFA.SenacEduca.Model\\Turma.cs",
               "RelativeDocumentMoniker": "Senac.ADS.PPFA.SenacEduca.Model\\Turma.cs",
@@ -283,18 +296,6 @@
             {
               "$type": "Document",
               "DocumentIndex": 17,
-              "Title": "FrmAluno.cs",
-              "DocumentMoniker": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4\u00BA Semestre\\PPFA\\Senac.ADS.PPFA.SenacEduca\\Senac.ADS.PPFA.SenacEduca.WinForms\\FrmAluno.cs",
-              "RelativeDocumentMoniker": "Senac.ADS.PPFA.SenacEduca.WinForms\\FrmAluno.cs",
-              "ToolTip": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4\u00BA Semestre\\PPFA\\Senac.ADS.PPFA.SenacEduca\\Senac.ADS.PPFA.SenacEduca.WinForms\\FrmAluno.cs",
-              "RelativeToolTip": "Senac.ADS.PPFA.SenacEduca.WinForms\\FrmAluno.cs",
-              "ViewState": "AgIAACsAAAAAAAAAAAAgwEsAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-05T16:14:02.134Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 16,
               "Title": "FrmAlunoLocalizar.Designer.cs",
               "DocumentMoniker": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4\u00BA Semestre\\PPFA\\Senac.ADS.PPFA.SenacEduca\\Senac.ADS.PPFA.SenacEduca.WinForms\\FrmAlunoLocalizar.Designer.cs",
               "RelativeDocumentMoniker": "Senac.ADS.PPFA.SenacEduca.WinForms\\FrmAlunoLocalizar.Designer.cs",
