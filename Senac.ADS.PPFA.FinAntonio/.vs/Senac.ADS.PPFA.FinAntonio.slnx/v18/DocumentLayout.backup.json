@@ -3,20 +3,12 @@
   "WorkspaceRootPath": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4\u00BA Semestre\\PPFA\\Senac.ADS.PPFA.FinAntonio\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{8D969126-1F01-4E90-A516-6B056CE029EA}|Senac.ADS.PPFA.FinAntonio.WinForms\\Senac.ADS.PPFA.FinAntonio.WinForms.csproj|c:\\users\\anton\\onedrive\\documentos\\ads\\4\u00BA semestre\\ppfa\\senac.ads.ppfa.finantonio\\senac.ads.ppfa.finantonio.winforms\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8D969126-1F01-4E90-A516-6B056CE029EA}|Senac.ADS.PPFA.FinAntonio.WinForms\\Senac.ADS.PPFA.FinAntonio.WinForms.csproj|solutionrelative:senac.ads.ppfa.finantonio.winforms\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{8D969126-1F01-4E90-A516-6B056CE029EA}|Senac.ADS.PPFA.FinAntonio.WinForms\\Senac.ADS.PPFA.FinAntonio.WinForms.csproj|c:\\users\\anton\\onedrive\\documentos\\ads\\4\u00BA semestre\\ppfa\\senac.ads.ppfa.finantonio\\senac.ads.ppfa.finantonio.winforms\\frmmovimentacaolista.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8D969126-1F01-4E90-A516-6B056CE029EA}|Senac.ADS.PPFA.FinAntonio.WinForms\\Senac.ADS.PPFA.FinAntonio.WinForms.csproj|solutionrelative:senac.ads.ppfa.finantonio.winforms\\frmmovimentacaolista.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8D969126-1F01-4E90-A516-6B056CE029EA}|Senac.ADS.PPFA.FinAntonio.WinForms\\Senac.ADS.PPFA.FinAntonio.WinForms.csproj|c:\\users\\anton\\onedrive\\documentos\\ads\\4\u00BA semestre\\ppfa\\senac.ads.ppfa.finantonio\\senac.ads.ppfa.finantonio.winforms\\frmformapagamento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8D969126-1F01-4E90-A516-6B056CE029EA}|Senac.ADS.PPFA.FinAntonio.WinForms\\Senac.ADS.PPFA.FinAntonio.WinForms.csproj|solutionrelative:senac.ads.ppfa.finantonio.winforms\\frmformapagamento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{8D969126-1F01-4E90-A516-6B056CE029EA}|Senac.ADS.PPFA.FinAntonio.WinForms\\Senac.ADS.PPFA.FinAntonio.WinForms.csproj|c:\\users\\anton\\onedrive\\documentos\\ads\\4\u00BA semestre\\ppfa\\senac.ads.ppfa.finantonio\\senac.ads.ppfa.finantonio.winforms\\frmformapagamentolista.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8D969126-1F01-4E90-A516-6B056CE029EA}|Senac.ADS.PPFA.FinAntonio.WinForms\\Senac.ADS.PPFA.FinAntonio.WinForms.csproj|solutionrelative:senac.ads.ppfa.finantonio.winforms\\frmformapagamentolista.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{8D969126-1F01-4E90-A516-6B056CE029EA}|Senac.ADS.PPFA.FinAntonio.WinForms\\Senac.ADS.PPFA.FinAntonio.WinForms.csproj|c:\\users\\anton\\onedrive\\documentos\\ads\\4\u00BA semestre\\ppfa\\senac.ads.ppfa.finantonio\\senac.ads.ppfa.finantonio.winforms\\frmformapagamentolista.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{8D969126-1F01-4E90-A516-6B056CE029EA}|Senac.ADS.PPFA.FinAntonio.WinForms\\Senac.ADS.PPFA.FinAntonio.WinForms.csproj|solutionrelative:senac.ads.ppfa.finantonio.winforms\\frmformapagamentolista.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{8D969126-1F01-4E90-A516-6B056CE029EA}|Senac.ADS.PPFA.FinAntonio.WinForms\\Senac.ADS.PPFA.FinAntonio.WinForms.csproj|c:\\users\\anton\\onedrive\\documentos\\ads\\4\u00BA semestre\\ppfa\\senac.ads.ppfa.finantonio\\senac.ads.ppfa.finantonio.winforms\\frmmovimentacaolista.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8D969126-1F01-4E90-A516-6B056CE029EA}|Senac.ADS.PPFA.FinAntonio.WinForms\\Senac.ADS.PPFA.FinAntonio.WinForms.csproj|solutionrelative:senac.ads.ppfa.finantonio.winforms\\frmmovimentacaolista.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     }
   ],
   "DocumentGroupContainers": [
@@ -26,57 +18,31 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "FrmFormaPagamento.cs",
-              "DocumentMoniker": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4\u00BA Semestre\\PPFA\\Senac.ADS.PPFA.FinAntonio\\Senac.ADS.PPFA.FinAntonio.WinForms\\FrmFormaPagamento.cs",
-              "RelativeDocumentMoniker": "Senac.ADS.PPFA.FinAntonio.WinForms\\FrmFormaPagamento.cs",
-              "ToolTip": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4\u00BA Semestre\\PPFA\\Senac.ADS.PPFA.FinAntonio\\Senac.ADS.PPFA.FinAntonio.WinForms\\FrmFormaPagamento.cs",
-              "RelativeToolTip": "Senac.ADS.PPFA.FinAntonio.WinForms\\FrmFormaPagamento.cs",
-              "ViewState": "AgIAAF8AAAAAAAAAAAAuwK8AAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-06T23:01:56.047Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4\u00BA Semestre\\PPFA\\Senac.ADS.PPFA.FinAntonio\\Senac.ADS.PPFA.FinAntonio.WinForms\\Program.cs",
-              "RelativeDocumentMoniker": "Senac.ADS.PPFA.FinAntonio.WinForms\\Program.cs",
-              "ToolTip": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4\u00BA Semestre\\PPFA\\Senac.ADS.PPFA.FinAntonio\\Senac.ADS.PPFA.FinAntonio.WinForms\\Program.cs",
-              "RelativeToolTip": "Senac.ADS.PPFA.FinAntonio.WinForms\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAAAAAAAAAAAA==",
+              "Title": "FrmMovimentacaoLista.cs",
+              "DocumentMoniker": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4\u00BA Semestre\\PPFA\\Senac.ADS.PPFA.FinAntonio\\Senac.ADS.PPFA.FinAntonio.WinForms\\FrmMovimentacaoLista.cs",
+              "RelativeDocumentMoniker": "Senac.ADS.PPFA.FinAntonio.WinForms\\FrmMovimentacaoLista.cs",
+              "ToolTip": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4\u00BA Semestre\\PPFA\\Senac.ADS.PPFA.FinAntonio\\Senac.ADS.PPFA.FinAntonio.WinForms\\FrmMovimentacaoLista.cs",
+              "RelativeToolTip": "Senac.ADS.PPFA.FinAntonio.WinForms\\FrmMovimentacaoLista.cs",
+              "ViewState": "AgIAAOgAAAAAAAAAAAAiwB8BAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-06T22:58:38.811Z",
+              "WhenOpened": "2026-12-07T00:33:44.703Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "FrmFormaPagamentoLista.cs",
-              "DocumentMoniker": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4\u00BA Semestre\\PPFA\\Senac.ADS.PPFA.FinAntonio\\Senac.ADS.PPFA.FinAntonio.WinForms\\FrmFormaPagamentoLista.cs",
-              "RelativeDocumentMoniker": "Senac.ADS.PPFA.FinAntonio.WinForms\\FrmFormaPagamentoLista.cs",
-              "ToolTip": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4\u00BA Semestre\\PPFA\\Senac.ADS.PPFA.FinAntonio\\Senac.ADS.PPFA.FinAntonio.WinForms\\FrmFormaPagamentoLista.cs",
-              "RelativeToolTip": "Senac.ADS.PPFA.FinAntonio.WinForms\\FrmFormaPagamentoLista.cs",
-              "ViewState": "AgIAABYAAAAAAAAAAAA2wGQAAAAlAAAAAAAAAA==",
+              "DocumentIndex": 1,
+              "Title": "FrmMovimentacaoLista.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4\u00BA Semestre\\PPFA\\Senac.ADS.PPFA.FinAntonio\\Senac.ADS.PPFA.FinAntonio.WinForms\\FrmMovimentacaoLista.cs",
+              "RelativeDocumentMoniker": "Senac.ADS.PPFA.FinAntonio.WinForms\\FrmMovimentacaoLista.cs",
+              "ToolTip": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4\u00BA Semestre\\PPFA\\Senac.ADS.PPFA.FinAntonio\\Senac.ADS.PPFA.FinAntonio.WinForms\\FrmMovimentacaoLista.cs [Design]",
+              "RelativeToolTip": "Senac.ADS.PPFA.FinAntonio.WinForms\\FrmMovimentacaoLista.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-06T22:55:58.092Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "FrmFormaPagamentoLista.cs [Design]",
-              "DocumentMoniker": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4\u00BA Semestre\\PPFA\\Senac.ADS.PPFA.FinAntonio\\Senac.ADS.PPFA.FinAntonio.WinForms\\FrmFormaPagamentoLista.cs",
-              "RelativeDocumentMoniker": "Senac.ADS.PPFA.FinAntonio.WinForms\\FrmFormaPagamentoLista.cs",
-              "ToolTip": "C:\\Users\\anton\\OneDrive\\Documentos\\ADS\\4\u00BA Semestre\\PPFA\\Senac.ADS.PPFA.FinAntonio\\Senac.ADS.PPFA.FinAntonio.WinForms\\FrmFormaPagamentoLista.cs [Design]",
-              "RelativeToolTip": "Senac.ADS.PPFA.FinAntonio.WinForms\\FrmFormaPagamentoLista.cs [Design]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-06T22:55:19.573Z",
+              "WhenOpened": "2026-12-07T00:33:43.071Z",
               "EditorCaption": " [Design]"
             }
           ]

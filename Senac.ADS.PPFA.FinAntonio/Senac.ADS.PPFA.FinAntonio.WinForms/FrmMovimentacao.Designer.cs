@@ -28,9 +28,9 @@
         /// </summary>
         private void InitializeComponent()
         {
-            DataGridViewCellStyle dataGridViewCellStyle7 = new DataGridViewCellStyle();
-            DataGridViewCellStyle dataGridViewCellStyle8 = new DataGridViewCellStyle();
-            DataGridViewCellStyle dataGridViewCellStyle9 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle1 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle2 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle3 = new DataGridViewCellStyle();
             txtCodigo = new ReaLTaiizor.Controls.MaterialTextBoxEdit();
             txtCodigoPessoa = new ReaLTaiizor.Controls.MaterialTextBoxEdit();
             btnOpcoes = new ReaLTaiizor.Controls.MaterialButton();
@@ -41,25 +41,25 @@
             txtValor = new ReaLTaiizor.Controls.MaterialTextBoxEdit();
             ckbQuitado = new ReaLTaiizor.Controls.MaterialCheckBox();
             materialCard1 = new ReaLTaiizor.Controls.MaterialCard();
-            cboConta = new ReaLTaiizor.Controls.MaterialComboBox();
-            materialComboBox2 = new ReaLTaiizor.Controls.MaterialComboBox();
-            txtDataPagamento = new ReaLTaiizor.Controls.MaterialMaskedTextBox();
-            txtValorPagamento = new ReaLTaiizor.Controls.MaterialTextBoxEdit();
-            btnMais = new ReaLTaiizor.Controls.MaterialButton();
-            btnMenos = new ReaLTaiizor.Controls.MaterialButton();
-            poisonDataGridView1 = new ReaLTaiizor.Controls.PoisonDataGridView();
+            dtgMovimentacao = new ReaLTaiizor.Controls.PoisonDataGridView();
             colCodigo = new DataGridViewTextBoxColumn();
             colConta = new DataGridViewTextBoxColumn();
             colFormaPagamento = new DataGridViewTextBoxColumn();
             colDataPagemento = new DataGridViewTextBoxColumn();
             colValor = new DataGridViewTextBoxColumn();
+            btnMenos = new ReaLTaiizor.Controls.MaterialButton();
+            btnMais = new ReaLTaiizor.Controls.MaterialButton();
+            txtValorPagamento = new ReaLTaiizor.Controls.MaterialTextBoxEdit();
+            txtDataPagamento = new ReaLTaiizor.Controls.MaterialMaskedTextBox();
+            cboFormaPagamento = new ReaLTaiizor.Controls.MaterialComboBox();
+            cboConta = new ReaLTaiizor.Controls.MaterialComboBox();
             materialCard2 = new ReaLTaiizor.Controls.MaterialCard();
             btnListar = new ReaLTaiizor.Controls.MaterialButton();
             btnInativar = new ReaLTaiizor.Controls.MaterialButton();
             btnSalvar = new ReaLTaiizor.Controls.MaterialButton();
             btnNovo = new ReaLTaiizor.Controls.MaterialButton();
             materialCard1.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)poisonDataGridView1).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)dtgMovimentacao).BeginInit();
             materialCard2.SuspendLayout();
             SuspendLayout();
             // 
@@ -146,6 +146,7 @@
             btnOpcoes.Type = ReaLTaiizor.Controls.MaterialButton.MaterialButtonType.Contained;
             btnOpcoes.UseAccentColor = false;
             btnOpcoes.UseVisualStyleBackColor = true;
+            btnOpcoes.Click += btnOpcoes_Click;
             // 
             // txtNome
             // 
@@ -346,12 +347,12 @@
             // materialCard1
             // 
             materialCard1.BackColor = Color.FromArgb(255, 255, 255);
-            materialCard1.Controls.Add(poisonDataGridView1);
+            materialCard1.Controls.Add(dtgMovimentacao);
             materialCard1.Controls.Add(btnMenos);
             materialCard1.Controls.Add(btnMais);
             materialCard1.Controls.Add(txtValorPagamento);
             materialCard1.Controls.Add(txtDataPagamento);
-            materialCard1.Controls.Add(materialComboBox2);
+            materialCard1.Controls.Add(cboFormaPagamento);
             materialCard1.Controls.Add(cboConta);
             materialCard1.Depth = 0;
             materialCard1.ForeColor = Color.FromArgb(222, 0, 0, 0);
@@ -360,54 +361,150 @@
             materialCard1.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.HOVER;
             materialCard1.Name = "materialCard1";
             materialCard1.Padding = new Padding(14);
-            materialCard1.Size = new Size(831, 179);
+            materialCard1.Size = new Size(831, 297);
             materialCard1.TabIndex = 31;
             // 
-            // cboConta
+            // dtgMovimentacao
             // 
-            cboConta.AutoResize = false;
-            cboConta.BackColor = Color.FromArgb(255, 255, 255);
-            cboConta.Depth = 0;
-            cboConta.DrawMode = DrawMode.OwnerDrawVariable;
-            cboConta.DropDownHeight = 174;
-            cboConta.DropDownStyle = ComboBoxStyle.DropDownList;
-            cboConta.DropDownWidth = 121;
-            cboConta.Font = new Font("Microsoft Sans Serif", 14F, FontStyle.Bold, GraphicsUnit.Pixel);
-            cboConta.ForeColor = Color.FromArgb(222, 0, 0, 0);
-            cboConta.FormattingEnabled = true;
-            cboConta.Hint = "Conta";
-            cboConta.IntegralHeight = false;
-            cboConta.ItemHeight = 43;
-            cboConta.Location = new Point(17, 16);
-            cboConta.MaxDropDownItems = 4;
-            cboConta.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.OUT;
-            cboConta.Name = "cboConta";
-            cboConta.Size = new Size(121, 49);
-            cboConta.StartIndex = 0;
-            cboConta.TabIndex = 0;
+            dtgMovimentacao.AllowUserToResizeRows = false;
+            dtgMovimentacao.BackgroundColor = Color.FromArgb(255, 255, 255);
+            dtgMovimentacao.BorderStyle = BorderStyle.None;
+            dtgMovimentacao.CellBorderStyle = DataGridViewCellBorderStyle.None;
+            dtgMovimentacao.ColumnHeadersBorderStyle = DataGridViewHeaderBorderStyle.None;
+            dataGridViewCellStyle1.Alignment = DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle1.BackColor = Color.FromArgb(0, 174, 219);
+            dataGridViewCellStyle1.Font = new Font("Segoe UI", 11F, FontStyle.Regular, GraphicsUnit.Pixel);
+            dataGridViewCellStyle1.ForeColor = Color.FromArgb(255, 255, 255);
+            dataGridViewCellStyle1.SelectionBackColor = Color.FromArgb(0, 198, 247);
+            dataGridViewCellStyle1.SelectionForeColor = Color.FromArgb(17, 17, 17);
+            dataGridViewCellStyle1.WrapMode = DataGridViewTriState.True;
+            dtgMovimentacao.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle1;
+            dtgMovimentacao.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            dtgMovimentacao.Columns.AddRange(new DataGridViewColumn[] { colCodigo, colConta, colFormaPagamento, colDataPagemento, colValor });
+            dataGridViewCellStyle2.Alignment = DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle2.BackColor = Color.FromArgb(255, 255, 255);
+            dataGridViewCellStyle2.Font = new Font("Segoe UI", 11F, FontStyle.Regular, GraphicsUnit.Pixel);
+            dataGridViewCellStyle2.ForeColor = Color.FromArgb(136, 136, 136);
+            dataGridViewCellStyle2.SelectionBackColor = Color.FromArgb(0, 198, 247);
+            dataGridViewCellStyle2.SelectionForeColor = Color.FromArgb(17, 17, 17);
+            dataGridViewCellStyle2.WrapMode = DataGridViewTriState.False;
+            dtgMovimentacao.DefaultCellStyle = dataGridViewCellStyle2;
+            dtgMovimentacao.EnableHeadersVisualStyles = false;
+            dtgMovimentacao.Font = new Font("Segoe UI", 11F, FontStyle.Regular, GraphicsUnit.Pixel);
+            dtgMovimentacao.GridColor = Color.FromArgb(255, 255, 255);
+            dtgMovimentacao.Location = new Point(16, 75);
+            dtgMovimentacao.Name = "dtgMovimentacao";
+            dtgMovimentacao.RowHeadersBorderStyle = DataGridViewHeaderBorderStyle.None;
+            dataGridViewCellStyle3.Alignment = DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle3.BackColor = Color.FromArgb(0, 174, 219);
+            dataGridViewCellStyle3.Font = new Font("Segoe UI", 11F, FontStyle.Regular, GraphicsUnit.Pixel);
+            dataGridViewCellStyle3.ForeColor = Color.FromArgb(255, 255, 255);
+            dataGridViewCellStyle3.SelectionBackColor = Color.FromArgb(0, 198, 247);
+            dataGridViewCellStyle3.SelectionForeColor = Color.FromArgb(17, 17, 17);
+            dataGridViewCellStyle3.WrapMode = DataGridViewTriState.True;
+            dtgMovimentacao.RowHeadersDefaultCellStyle = dataGridViewCellStyle3;
+            dtgMovimentacao.RowHeadersWidthSizeMode = DataGridViewRowHeadersWidthSizeMode.DisableResizing;
+            dtgMovimentacao.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
+            dtgMovimentacao.Size = new Size(797, 205);
+            dtgMovimentacao.TabIndex = 33;
             // 
-            // materialComboBox2
+            // colCodigo
             // 
-            materialComboBox2.AutoResize = false;
-            materialComboBox2.BackColor = Color.FromArgb(255, 255, 255);
-            materialComboBox2.Depth = 0;
-            materialComboBox2.DrawMode = DrawMode.OwnerDrawVariable;
-            materialComboBox2.DropDownHeight = 174;
-            materialComboBox2.DropDownStyle = ComboBoxStyle.DropDownList;
-            materialComboBox2.DropDownWidth = 121;
-            materialComboBox2.Font = new Font("Microsoft Sans Serif", 14F, FontStyle.Bold, GraphicsUnit.Pixel);
-            materialComboBox2.ForeColor = Color.FromArgb(222, 0, 0, 0);
-            materialComboBox2.FormattingEnabled = true;
-            materialComboBox2.Hint = "Forma Pgto";
-            materialComboBox2.IntegralHeight = false;
-            materialComboBox2.ItemHeight = 43;
-            materialComboBox2.Location = new Point(167, 16);
-            materialComboBox2.MaxDropDownItems = 4;
-            materialComboBox2.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.OUT;
-            materialComboBox2.Name = "materialComboBox2";
-            materialComboBox2.Size = new Size(121, 49);
-            materialComboBox2.StartIndex = 0;
-            materialComboBox2.TabIndex = 1;
+            colCodigo.HeaderText = "#";
+            colCodigo.Name = "colCodigo";
+            // 
+            // colConta
+            // 
+            colConta.HeaderText = "Conta";
+            colConta.Name = "colConta";
+            // 
+            // colFormaPagamento
+            // 
+            colFormaPagamento.HeaderText = "Forma de Pagamento";
+            colFormaPagamento.Name = "colFormaPagamento";
+            // 
+            // colDataPagemento
+            // 
+            colDataPagemento.HeaderText = "Data";
+            colDataPagemento.Name = "colDataPagemento";
+            // 
+            // colValor
+            // 
+            colValor.HeaderText = " Valor";
+            colValor.Name = "colValor";
+            // 
+            // btnMenos
+            // 
+            btnMenos.AutoSizeMode = AutoSizeMode.GrowAndShrink;
+            btnMenos.Density = ReaLTaiizor.Controls.MaterialButton.MaterialButtonDensity.Default;
+            btnMenos.Depth = 0;
+            btnMenos.HighEmphasis = true;
+            btnMenos.Icon = null;
+            btnMenos.IconType = ReaLTaiizor.Controls.MaterialButton.MaterialIconType.Rebase;
+            btnMenos.Location = new Point(749, 30);
+            btnMenos.Margin = new Padding(4, 6, 4, 6);
+            btnMenos.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.HOVER;
+            btnMenos.Name = "btnMenos";
+            btnMenos.NoAccentTextColor = Color.Empty;
+            btnMenos.Size = new Size(64, 36);
+            btnMenos.TabIndex = 32;
+            btnMenos.Text = "-";
+            btnMenos.Type = ReaLTaiizor.Controls.MaterialButton.MaterialButtonType.Contained;
+            btnMenos.UseAccentColor = false;
+            btnMenos.UseVisualStyleBackColor = true;
+            btnMenos.Click += btnMenos_Click;
+            // 
+            // btnMais
+            // 
+            btnMais.AutoSizeMode = AutoSizeMode.GrowAndShrink;
+            btnMais.Density = ReaLTaiizor.Controls.MaterialButton.MaterialButtonDensity.Default;
+            btnMais.Depth = 0;
+            btnMais.HighEmphasis = true;
+            btnMais.Icon = null;
+            btnMais.IconType = ReaLTaiizor.Controls.MaterialButton.MaterialIconType.Rebase;
+            btnMais.Location = new Point(663, 30);
+            btnMais.Margin = new Padding(4, 6, 4, 6);
+            btnMais.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.HOVER;
+            btnMais.Name = "btnMais";
+            btnMais.NoAccentTextColor = Color.Empty;
+            btnMais.Size = new Size(64, 36);
+            btnMais.TabIndex = 31;
+            btnMais.Text = "+";
+            btnMais.Type = ReaLTaiizor.Controls.MaterialButton.MaterialButtonType.Contained;
+            btnMais.UseAccentColor = false;
+            btnMais.UseVisualStyleBackColor = true;
+            btnMais.Click += btnMais_Click;
+            // 
+            // txtValorPagamento
+            // 
+            txtValorPagamento.AnimateReadOnly = false;
+            txtValorPagamento.AutoCompleteMode = AutoCompleteMode.None;
+            txtValorPagamento.AutoCompleteSource = AutoCompleteSource.None;
+            txtValorPagamento.BackgroundImageLayout = ImageLayout.None;
+            txtValorPagamento.CharacterCasing = CharacterCasing.Normal;
+            txtValorPagamento.Depth = 0;
+            txtValorPagamento.Font = new Font("Microsoft Sans Serif", 16F, FontStyle.Regular, GraphicsUnit.Pixel);
+            txtValorPagamento.HideSelection = true;
+            txtValorPagamento.Hint = "Valor";
+            txtValorPagamento.LeadingIcon = null;
+            txtValorPagamento.Location = new Point(481, 18);
+            txtValorPagamento.MaxLength = 32767;
+            txtValorPagamento.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.OUT;
+            txtValorPagamento.Name = "txtValorPagamento";
+            txtValorPagamento.PasswordChar = '\0';
+            txtValorPagamento.PrefixSuffixText = null;
+            txtValorPagamento.ReadOnly = false;
+            txtValorPagamento.RightToLeft = RightToLeft.No;
+            txtValorPagamento.SelectedText = "";
+            txtValorPagamento.SelectionLength = 0;
+            txtValorPagamento.SelectionStart = 0;
+            txtValorPagamento.ShortcutsEnabled = true;
+            txtValorPagamento.Size = new Size(163, 48);
+            txtValorPagamento.TabIndex = 30;
+            txtValorPagamento.TabStop = false;
+            txtValorPagamento.TextAlign = HorizontalAlignment.Left;
+            txtValorPagamento.TrailingIcon = null;
+            txtValorPagamento.UseSystemPasswordChar = false;
             // 
             // txtDataPagamento
             // 
@@ -452,145 +549,51 @@
             txtDataPagamento.UseSystemPasswordChar = false;
             txtDataPagamento.ValidatingType = null;
             // 
-            // txtValorPagamento
+            // cboFormaPagamento
             // 
-            txtValorPagamento.AnimateReadOnly = false;
-            txtValorPagamento.AutoCompleteMode = AutoCompleteMode.None;
-            txtValorPagamento.AutoCompleteSource = AutoCompleteSource.None;
-            txtValorPagamento.BackgroundImageLayout = ImageLayout.None;
-            txtValorPagamento.CharacterCasing = CharacterCasing.Normal;
-            txtValorPagamento.Depth = 0;
-            txtValorPagamento.Font = new Font("Microsoft Sans Serif", 16F, FontStyle.Regular, GraphicsUnit.Pixel);
-            txtValorPagamento.HideSelection = true;
-            txtValorPagamento.Hint = "Valor";
-            txtValorPagamento.LeadingIcon = null;
-            txtValorPagamento.Location = new Point(481, 18);
-            txtValorPagamento.MaxLength = 32767;
-            txtValorPagamento.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.OUT;
-            txtValorPagamento.Name = "txtValorPagamento";
-            txtValorPagamento.PasswordChar = '\0';
-            txtValorPagamento.PrefixSuffixText = null;
-            txtValorPagamento.ReadOnly = false;
-            txtValorPagamento.RightToLeft = RightToLeft.No;
-            txtValorPagamento.SelectedText = "";
-            txtValorPagamento.SelectionLength = 0;
-            txtValorPagamento.SelectionStart = 0;
-            txtValorPagamento.ShortcutsEnabled = true;
-            txtValorPagamento.Size = new Size(163, 48);
-            txtValorPagamento.TabIndex = 30;
-            txtValorPagamento.TabStop = false;
-            txtValorPagamento.TextAlign = HorizontalAlignment.Left;
-            txtValorPagamento.TrailingIcon = null;
-            txtValorPagamento.UseSystemPasswordChar = false;
+            cboFormaPagamento.AutoResize = false;
+            cboFormaPagamento.BackColor = Color.FromArgb(255, 255, 255);
+            cboFormaPagamento.Depth = 0;
+            cboFormaPagamento.DrawMode = DrawMode.OwnerDrawVariable;
+            cboFormaPagamento.DropDownHeight = 174;
+            cboFormaPagamento.DropDownStyle = ComboBoxStyle.DropDownList;
+            cboFormaPagamento.DropDownWidth = 121;
+            cboFormaPagamento.Font = new Font("Microsoft Sans Serif", 14F, FontStyle.Bold, GraphicsUnit.Pixel);
+            cboFormaPagamento.ForeColor = Color.FromArgb(222, 0, 0, 0);
+            cboFormaPagamento.FormattingEnabled = true;
+            cboFormaPagamento.Hint = "Forma Pgto";
+            cboFormaPagamento.IntegralHeight = false;
+            cboFormaPagamento.ItemHeight = 43;
+            cboFormaPagamento.Location = new Point(167, 16);
+            cboFormaPagamento.MaxDropDownItems = 4;
+            cboFormaPagamento.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.OUT;
+            cboFormaPagamento.Name = "cboFormaPagamento";
+            cboFormaPagamento.Size = new Size(121, 49);
+            cboFormaPagamento.StartIndex = 0;
+            cboFormaPagamento.TabIndex = 1;
             // 
-            // btnMais
+            // cboConta
             // 
-            btnMais.AutoSizeMode = AutoSizeMode.GrowAndShrink;
-            btnMais.Density = ReaLTaiizor.Controls.MaterialButton.MaterialButtonDensity.Default;
-            btnMais.Depth = 0;
-            btnMais.HighEmphasis = true;
-            btnMais.Icon = null;
-            btnMais.IconType = ReaLTaiizor.Controls.MaterialButton.MaterialIconType.Rebase;
-            btnMais.Location = new Point(663, 30);
-            btnMais.Margin = new Padding(4, 6, 4, 6);
-            btnMais.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.HOVER;
-            btnMais.Name = "btnMais";
-            btnMais.NoAccentTextColor = Color.Empty;
-            btnMais.Size = new Size(64, 36);
-            btnMais.TabIndex = 31;
-            btnMais.Text = "+";
-            btnMais.Type = ReaLTaiizor.Controls.MaterialButton.MaterialButtonType.Contained;
-            btnMais.UseAccentColor = false;
-            btnMais.UseVisualStyleBackColor = true;
-            // 
-            // btnMenos
-            // 
-            btnMenos.AutoSizeMode = AutoSizeMode.GrowAndShrink;
-            btnMenos.Density = ReaLTaiizor.Controls.MaterialButton.MaterialButtonDensity.Default;
-            btnMenos.Depth = 0;
-            btnMenos.HighEmphasis = true;
-            btnMenos.Icon = null;
-            btnMenos.IconType = ReaLTaiizor.Controls.MaterialButton.MaterialIconType.Rebase;
-            btnMenos.Location = new Point(749, 30);
-            btnMenos.Margin = new Padding(4, 6, 4, 6);
-            btnMenos.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.HOVER;
-            btnMenos.Name = "btnMenos";
-            btnMenos.NoAccentTextColor = Color.Empty;
-            btnMenos.Size = new Size(64, 36);
-            btnMenos.TabIndex = 32;
-            btnMenos.Text = "-";
-            btnMenos.Type = ReaLTaiizor.Controls.MaterialButton.MaterialButtonType.Contained;
-            btnMenos.UseAccentColor = false;
-            btnMenos.UseVisualStyleBackColor = true;
-            // 
-            // poisonDataGridView1
-            // 
-            poisonDataGridView1.AllowUserToResizeRows = false;
-            poisonDataGridView1.BackgroundColor = Color.FromArgb(255, 255, 255);
-            poisonDataGridView1.BorderStyle = BorderStyle.None;
-            poisonDataGridView1.CellBorderStyle = DataGridViewCellBorderStyle.None;
-            poisonDataGridView1.ColumnHeadersBorderStyle = DataGridViewHeaderBorderStyle.None;
-            dataGridViewCellStyle7.Alignment = DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle7.BackColor = Color.FromArgb(0, 174, 219);
-            dataGridViewCellStyle7.Font = new Font("Segoe UI", 11F, FontStyle.Regular, GraphicsUnit.Pixel);
-            dataGridViewCellStyle7.ForeColor = Color.FromArgb(255, 255, 255);
-            dataGridViewCellStyle7.SelectionBackColor = Color.FromArgb(0, 198, 247);
-            dataGridViewCellStyle7.SelectionForeColor = Color.FromArgb(17, 17, 17);
-            dataGridViewCellStyle7.WrapMode = DataGridViewTriState.True;
-            poisonDataGridView1.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle7;
-            poisonDataGridView1.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            poisonDataGridView1.Columns.AddRange(new DataGridViewColumn[] { colCodigo, colConta, colFormaPagamento, colDataPagemento, colValor });
-            dataGridViewCellStyle8.Alignment = DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle8.BackColor = Color.FromArgb(255, 255, 255);
-            dataGridViewCellStyle8.Font = new Font("Segoe UI", 11F, FontStyle.Regular, GraphicsUnit.Pixel);
-            dataGridViewCellStyle8.ForeColor = Color.FromArgb(136, 136, 136);
-            dataGridViewCellStyle8.SelectionBackColor = Color.FromArgb(0, 198, 247);
-            dataGridViewCellStyle8.SelectionForeColor = Color.FromArgb(17, 17, 17);
-            dataGridViewCellStyle8.WrapMode = DataGridViewTriState.False;
-            poisonDataGridView1.DefaultCellStyle = dataGridViewCellStyle8;
-            poisonDataGridView1.EnableHeadersVisualStyles = false;
-            poisonDataGridView1.Font = new Font("Segoe UI", 11F, FontStyle.Regular, GraphicsUnit.Pixel);
-            poisonDataGridView1.GridColor = Color.FromArgb(255, 255, 255);
-            poisonDataGridView1.Location = new Point(17, 92);
-            poisonDataGridView1.Name = "poisonDataGridView1";
-            poisonDataGridView1.RowHeadersBorderStyle = DataGridViewHeaderBorderStyle.None;
-            dataGridViewCellStyle9.Alignment = DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle9.BackColor = Color.FromArgb(0, 174, 219);
-            dataGridViewCellStyle9.Font = new Font("Segoe UI", 11F, FontStyle.Regular, GraphicsUnit.Pixel);
-            dataGridViewCellStyle9.ForeColor = Color.FromArgb(255, 255, 255);
-            dataGridViewCellStyle9.SelectionBackColor = Color.FromArgb(0, 198, 247);
-            dataGridViewCellStyle9.SelectionForeColor = Color.FromArgb(17, 17, 17);
-            dataGridViewCellStyle9.WrapMode = DataGridViewTriState.True;
-            poisonDataGridView1.RowHeadersDefaultCellStyle = dataGridViewCellStyle9;
-            poisonDataGridView1.RowHeadersWidthSizeMode = DataGridViewRowHeadersWidthSizeMode.DisableResizing;
-            poisonDataGridView1.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
-            poisonDataGridView1.Size = new Size(797, 150);
-            poisonDataGridView1.TabIndex = 33;
-            // 
-            // colCodigo
-            // 
-            colCodigo.HeaderText = "#";
-            colCodigo.Name = "colCodigo";
-            // 
-            // colConta
-            // 
-            colConta.HeaderText = "Conta";
-            colConta.Name = "colConta";
-            // 
-            // colFormaPagamento
-            // 
-            colFormaPagamento.HeaderText = "Forma de Pagamento";
-            colFormaPagamento.Name = "colFormaPagamento";
-            // 
-            // colDataPagemento
-            // 
-            colDataPagemento.HeaderText = "Data";
-            colDataPagemento.Name = "colDataPagemento";
-            // 
-            // colValor
-            // 
-            colValor.HeaderText = " Valor";
-            colValor.Name = "colValor";
+            cboConta.AutoResize = false;
+            cboConta.BackColor = Color.FromArgb(255, 255, 255);
+            cboConta.Depth = 0;
+            cboConta.DrawMode = DrawMode.OwnerDrawVariable;
+            cboConta.DropDownHeight = 174;
+            cboConta.DropDownStyle = ComboBoxStyle.DropDownList;
+            cboConta.DropDownWidth = 121;
+            cboConta.Font = new Font("Microsoft Sans Serif", 14F, FontStyle.Bold, GraphicsUnit.Pixel);
+            cboConta.ForeColor = Color.FromArgb(222, 0, 0, 0);
+            cboConta.FormattingEnabled = true;
+            cboConta.Hint = "Conta";
+            cboConta.IntegralHeight = false;
+            cboConta.ItemHeight = 43;
+            cboConta.Location = new Point(17, 16);
+            cboConta.MaxDropDownItems = 4;
+            cboConta.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.OUT;
+            cboConta.Name = "cboConta";
+            cboConta.Size = new Size(121, 49);
+            cboConta.StartIndex = 0;
+            cboConta.TabIndex = 0;
             // 
             // materialCard2
             // 
@@ -601,7 +604,7 @@
             materialCard2.Controls.Add(btnNovo);
             materialCard2.Depth = 0;
             materialCard2.ForeColor = Color.FromArgb(222, 0, 0, 0);
-            materialCard2.Location = new Point(17, 559);
+            materialCard2.Location = new Point(18, 685);
             materialCard2.Margin = new Padding(14);
             materialCard2.MouseState = ReaLTaiizor.Helper.MaterialDrawHelper.MaterialMouseState.HOVER;
             materialCard2.Name = "materialCard2";
@@ -668,6 +671,7 @@
             btnSalvar.Type = ReaLTaiizor.Controls.MaterialButton.MaterialButtonType.Contained;
             btnSalvar.UseAccentColor = false;
             btnSalvar.UseVisualStyleBackColor = true;
+            btnSalvar.Click += btnSalvar_Click;
             // 
             // btnNovo
             // 
@@ -688,12 +692,13 @@
             btnNovo.Type = ReaLTaiizor.Controls.MaterialButton.MaterialButtonType.Contained;
             btnNovo.UseAccentColor = false;
             btnNovo.UseVisualStyleBackColor = true;
+            btnNovo.Click += btnNovo_Click;
             // 
             // FrmMovimentacao
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(929, 692);
+            ClientSize = new Size(929, 902);
             Controls.Add(materialCard2);
             Controls.Add(materialCard1);
             Controls.Add(ckbQuitado);
@@ -709,7 +714,7 @@
             Text = "FormMovimentacao";
             materialCard1.ResumeLayout(false);
             materialCard1.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)poisonDataGridView1).EndInit();
+            ((System.ComponentModel.ISupportInitialize)dtgMovimentacao).EndInit();
             materialCard2.ResumeLayout(false);
             materialCard2.PerformLayout();
             ResumeLayout(false);
@@ -729,7 +734,7 @@
         private ReaLTaiizor.Controls.MaterialTextBoxEdit txtValor;
         private ReaLTaiizor.Controls.MaterialCheckBox ckbQuitado;
         private ReaLTaiizor.Controls.MaterialCard materialCard1;
-        private ReaLTaiizor.Controls.PoisonDataGridView poisonDataGridView1;
+        private ReaLTaiizor.Controls.PoisonDataGridView dtgMovimentacao;
         private DataGridViewTextBoxColumn colCodigo;
         private DataGridViewTextBoxColumn colConta;
         private DataGridViewTextBoxColumn colFormaPagamento;
@@ -739,7 +744,7 @@
         private ReaLTaiizor.Controls.MaterialButton btnMais;
         private ReaLTaiizor.Controls.MaterialTextBoxEdit txtValorPagamento;
         private ReaLTaiizor.Controls.MaterialMaskedTextBox txtDataPagamento;
-        private ReaLTaiizor.Controls.MaterialComboBox materialComboBox2;
+        private ReaLTaiizor.Controls.MaterialComboBox cboFormaPagamento;
         private ReaLTaiizor.Controls.MaterialComboBox cboConta;
         private ReaLTaiizor.Controls.MaterialCard materialCard2;
         private ReaLTaiizor.Controls.MaterialButton btnListar;

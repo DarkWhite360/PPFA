@@ -1,4 +1,4 @@
-﻿
+﻿using Microsoft.EntityFrameworkCore.Storage.ValueConversion;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore.Metadata.Builders;
 using Senac.ADS.PPFA.FinAntonio.Models;
@@ -35,7 +35,14 @@ namespace Senac.ADS.PPFA.FinAntonio.Infrastructure.Configurations
                 .IsRequired()
                 .OnDelete(DeleteBehavior.Restrict);
 
+            var conversaoData = new ValueConverter<DateOnly, DateTime>(
+                data => data.ToDateTime(TimeOnly.MinValue),
+                data => DateOnly.FromDateTime(data)
+            );
+
             builder.Property(p => p.DataPagamento)
+                .HasConversion(conversaoData)
+                .HasColumnType("date")
                 .IsRequired();
 
             builder.Property(p => p.ValorPago)

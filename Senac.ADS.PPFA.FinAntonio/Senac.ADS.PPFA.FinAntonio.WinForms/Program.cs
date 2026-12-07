@@ -34,7 +34,7 @@ namespace Senac.ADS.PPFA.FinAntonio.WinForms
             using var scope = serviceProvider.CreateScope();
 
             // Resolve o formulário e suas dependências automaticamente
-            var form = scope.ServiceProvider.GetRequiredService<FrmMovimentacao>();
+            var form = scope.ServiceProvider.GetRequiredService<FrmMovimentacaoLista>();
 
             Application.Run(form);
         }

@@ -2,6 +2,7 @@ using Senac.ADS.PPFA.FinAntonio.Models;
 using ReaLTaiizor.Forms;
 using Senac.ADS.PPFA.FinAntonio.Infrastructure.Repositories.Interfaces;
 using Equin.ApplicationFramework;
+using System.ComponentModel;
 
 namespace Senac.ADS.PPFA.FinAntonio.WinForms
 {
@@ -13,9 +14,21 @@ namespace Senac.ADS.PPFA.FinAntonio.WinForms
 
         private BindingListView<Pessoa>? datasource;
 
+        // utilizado para a seleção de pessoas no FrmMovimentacao//
+        [Browsable(false)]
+        [DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
+        public bool ModoSelecao { get; set; } = false;
+
+        [Browsable(false)]
+        [DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
+        public Pessoa? PessoaSelecionada { get; private set; }
+
+        //------------------------------------------------------//
         public FrmPessoaLista(IPessoaRepository pessoaRepository)
         {
             InitializeComponent();
+
+            dtgListaPessoas.CellDoubleClick += dtgListaPessoas_CellDoubleClick;
 
             _pessoaRepository = pessoaRepository;
 
@@ -153,6 +166,45 @@ namespace Senac.ADS.PPFA.FinAntonio.WinForms
             }
 
             ExibirPessoas(pessoasFiltradas);
+        }
+
+        // Selecioanr a pessoa para trazer as informações em FrmMovimentacao 
+
+        private void dtgListaPessoas_CellDoubleClick( object? sender, DataGridViewCellEventArgs e)
+        {
+            if (!ModoSelecao)
+                return;
+
+            if (e.RowIndex < 0)
+                return;
+
+            if (!int.TryParse(
+                dtgListaPessoas.Rows[e.RowIndex].Cells["colCodigo"].Value?.ToString(),
+                out int codigo))
+                return;
+
+            Pessoa? pessoa = _pessoas.FirstOrDefault(p => p.Codigo == codigo);
+
+            if (pessoa == null)
+                return;
+
+            if (!pessoa.Ativo)
+            {
+                MessageBox.Show(
+                    "Não é possível selecionar uma pessoa inativa.",
+                    "Atenção",
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Warning
+                );
+
+                return;
+            }
+
+            PessoaSelecionada = pessoa;
+
+            DialogResult = DialogResult.OK;
+
+            Close();
         }
 
         private void btnFiltrar_Click(object sender, EventArgs e)
